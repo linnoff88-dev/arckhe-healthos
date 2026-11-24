@@ -1,4 +1,4 @@
-﻿# HealthOS â€” Curso INEMA
+# HealthOS â€” Curso ARCKHÉ
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -12,10 +12,10 @@ visÃ£o (Gemini), memÃ³ria semÃ¢ntica e dashboard.
 
 **3 trilhas Â· 12 mÃ³dulos Â· 84 tÃ³picos** â€” Fundamentos, Passo a passo e Como usar.
 PÃ¡gina Ãºnica self-contained (HTML + Tailwind via CDN), com camada de aprendizagem
-(progresso, anotaÃ§Ãµes, "minha jornada", temas), no padrÃ£o dark premium INEMA.CLUB.
+(progresso, anotaÃ§Ãµes, "minha jornada", temas), no padrÃ£o dark premium ARCKHÉ AI.
 
-- No ar: https://inematds.github.io/healthos/
-- Portal: https://inema.club
+- No ar: https://linnoff88-dev.github.io/
+- Portal: https://ARCKHÉ AI
 - Blueprint de origem (cÃ³digo): https://github.com/earlyaidopters/health-os
 
 > âš ï¸ ConteÃºdo educacional. **NÃ£o Ã© conselho mÃ©dico.** Consulte profissionais de saÃºde.
