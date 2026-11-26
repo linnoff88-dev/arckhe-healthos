@@ -255,13 +255,13 @@
 <pre class="p-5 text-xs sm:text-sm overflow-x-auto font-mono text-neutral-300 leading-relaxed bg-dark-900"><code># agent.yaml.example  →  copie para agent.yaml e edite
 name: health-coach
 
-# o bot NÃO guarda o token aqui — guarda o NOME da variável
+# o bot NêO guarda o token aqui — guarda o NOME da variável
 # de ambiente que o agente lê do seu ~/.env (segredo fora do git)
 telegram_bot_token_env: HEALTH_BOT_TOKEN
 
 slash_commands:
   - command: checkin
-    description: Revisão da manhã guiada pela recuperação
+    description: Revisêo da manhê guiada pela recuperaçêo
   - command: today
     description: O plano de hoje (treino, comida, café)
   - command: sofar
@@ -308,7 +308,7 @@ slash_commands:
 <pre class="p-5 text-xs sm:text-sm overflow-x-auto font-mono text-neutral-300 leading-relaxed bg-dark-900"><code># CLAUDE.md — o cérebro do coach (preencha com o SEU perfil)
 
 ## Meta (goal)
-&lt;ex.: recomposição — perder ~4 kg de gordura mantendo massa até dez&gt;
+&lt;ex.: recomposiçêo — perder ~4 kg de gordura mantendo massa até dez&gt;
 
 ## Exames (bloods)
 &lt;só os SEUS valores: ApoB 95, HOMA-IR 1.4, Vitamina D 28, ...&gt;
@@ -522,7 +522,7 @@ weight:   82.4 kg  (7d: -0.6 kg ↓)
 today:    1 240 kcal · 96 g proteína · café 1×
 last night: recovery 71% · HRV 64 ms · sono 7h20
 7d sleep: média 6h54  (meta 7h30)
-goals:    recomposição — manter massa, -4 kg gordura</code></pre>
+goals:    recomposiçêo — manter massa, -4 kg gordura</code></pre>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🔎</span> Por qué ejecutarlo por separado</h3>
@@ -568,14 +568,14 @@ goals:    recomposição — manter massa, -4 kg gordura</code></pre>
 python3 agent/scripts/mem.py recall "&lt;o que você quer lembrar&gt;"
 
 # ex.: como o álcool costuma afetar o meu sono
-python3 agent/scripts/mem.py recall "vinho à noite e recuperação"</code></pre>
+python3 agent/scripts/mem.py recall "vinho à noite e recuperaçêo"</code></pre>
 <div class="px-5 py-3 border-t border-dark-600 text-sm text-neutral-400">
 <strong class="text-blue-400">Cómo verificar:</strong> debe aparecer una lista de mensajes anteriores <strong>relevantes</strong> (con fecha y una puntuación de similitud), no cualquier último mensaje. Ejemplo de salida (ficticio):
           </div>
-<pre class="px-5 pb-5 pt-3 text-xs overflow-x-auto font-mono text-neutral-400 leading-relaxed bg-dark-900"><code>recall "vinho à noite e recuperação"  →  3 hits
+<pre class="px-5 pb-5 pt-3 text-xs overflow-x-auto font-mono text-neutral-400 leading-relaxed bg-dark-900"><code>recall "vinho à noite e recuperaçêo"  →  3 hits
 0.89  2026-06-12  "bebi 2 taças no jantar, dormi mal"
 0.84  2026-05-28  "recovery caiu p/ 48% depois do churrasco c/ cerveja"
-0.79  2026-05-09  "noites sem álcool: HRV mais alto na manhã"</code></pre>
+0.79  2026-05-09  "noites sem álcool: HRV mais alto na manhê"</code></pre>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">🧠</span> La memoria es el producto</h3>
@@ -731,7 +731,7 @@ python3 agent/scripts/mem.py recall "vinho à noite e recuperação"</code></pre
       window.ARCKHÉ.init();
       if (ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-2-3#q1', {
         answer: 1,
-        explain: { 0: 'Quase — o campo existe, mas ele guarda o NOME da variável, não o token cru.', 1: 'Isso. O token vive no ~/.env; o agent.yaml só aponta para a variável HEALTH_BOT_TOKEN.', 2: 'Não — o CLAUDE.md é o perfil de saúde; segredos nunca ficam lá.' }
+        explain: { 0: 'Quase — o campo existe, mas ele guarda o NOME da variável, nêo o token cru.', 1: 'Isso. O token vive no ~/.env; o agent.yaml só aponta para a variável HEALTH_BOT_TOKEN.', 2: 'Nêo — o CLAUDE.md é o perfil de saúde; segredos nunca ficam lá.' }
       });
     }
   </script>

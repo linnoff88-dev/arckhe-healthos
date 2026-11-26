@@ -185,7 +185,7 @@
 </div>
 </nav>
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-purple-400" href="../../index.html">Início</a><span>/</span>
 <a class="hover:text-purple-400" href="index.html">Como usar</a><span>/</span>
@@ -217,7 +217,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- TOC -->
 <nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
-<p class="text-neutral-400 mb-2">Seção <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">7</span></p>
+<p class="text-neutral-400 mb-2">Seçêo <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">7</span></p>
 <ol class="space-y-1 text-neutral-400">
 <li><a class="ARCKHÉ-toc-link hover:text-purple-400" href="#topico-1">1. O link /healthdb</a></li>
 <li><a class="ARCKHÉ-toc-link hover:text-purple-400" href="#topico-2">2. Card Sleep &amp; Recovery</a></li>
@@ -238,16 +238,16 @@
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p1">O coach mora no Telegram, mas às vezes você quer <strong class="text-purple-400">ver tudo de uma vez</strong> — sono da semana, peso caindo, pressão, intake. Pra isso existe o comando <code class="font-mono text-sm bg-dark-700 px-1 rounded">/healthdb</code>: ele te manda um botão de <strong class="text-purple-400">deep-link</strong> que abre o dashboard ao vivo, lendo direto do seu Supabase. É a mesma verdade do bot, só que num painel visual.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p1">O coach mora no Telegram, mas às vezes você quer <strong class="text-purple-400">ver tudo de uma vez</strong> — sono da semana, peso caindo, pressêo, intake. Pra isso existe o comando <code class="font-mono text-sm bg-dark-700 px-1 rounded">/healthdb</code>: ele te manda um botêo de <strong class="text-purple-400">deep-link</strong> que abre o dashboard ao vivo, lendo direto do seu Supabase. É a mesma verdade do bot, só que num painel visual.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-purple-400 mb-2">🟣 Novo aqui?</p>
 <ul class="space-y-2 text-sm text-neutral-300">
 <li><strong>Dashboard</strong> — uma página web (em <code class="font-mono text-xs bg-dark-700 px-1 rounded">agent/dashboard/</code>) que lê o seu Supabase e desenha cards e gráficos. Mesmo banco do coach, outra janela.</li>
 <li><strong>Deep-link</strong> — um link que já abre direto no lugar certo e <em>autenticado</em>. Aqui ele carrega o seu token de uma vez só, sem você digitar senha.</li>
-<li><strong>Cookie HttpOnly</strong> — um cookie que o navegador guarda mas o JavaScript da página <em>não</em> consegue ler. Serve pra esconder o token de scripts maliciosos.</li>
+<li><strong>Cookie HttpOnly</strong> — um cookie que o navegador guarda mas o JavaScript da página <em>nêo</em> consegue ler. Serve pra esconder o token de scripts maliciosos.</li>
 </ul>
 </div>
-<!-- MOCK do dashboard (recriação ilustrativa) -->
+<!-- MOCK do dashboard (recriaçêo ilustrativa) -->
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
 <div class="rounded-xl overflow-hidden border border-dark-600 bg-dark-800 shadow-lg">
 <!-- barra de título -->
@@ -292,7 +292,7 @@
 <div class="h-2 rounded-full bg-dark-700 mt-2 overflow-hidden"><span class="block h-full" style="width:74%;background:#c084fc"></span></div>
 </div>
 <div class="bg-dark-900 rounded-lg p-3 border border-dark-600">
-<div class="text-[11px] text-neutral-400 mb-1">🩺 Pressão</div>
+<div class="text-[11px] text-neutral-400 mb-1">🩺 Pressêo</div>
 <div class="text-lg font-bold text-emerald-400">118/76</div>
 <div class="text-[11px] text-neutral-400 mt-1">média 7 d · estável</div>
 </div>
@@ -308,9 +308,9 @@
 </div>
 </div>
 </div>
-<p class="text-[11px] text-neutral-500 mt-2 px-1 italic">🎛️ Recriação ilustrativa do dashboard — <strong>não é screenshot real</strong>. Números fictícios, só para mostrar o leiaute.</p>
+<p class="text-[11px] text-neutral-500 mt-2 px-1 italic">🎛️ Recriaçêo ilustrativa do dashboard — <strong>nêo é screenshot real</strong>. Números fictícios, só para mostrar o leiaute.</p>
 </div>
-<p class="text-xs text-neutral-400 mb-6 px-1">📊 <strong>Como ler:</strong> a janela tem a barra de título (3 bolinhas) e cards independentes. Cada card é uma fonte: sono, peso, intake, pressão, HRV. As mini-barras mostram a <em>tendência</em>, não só o número de hoje — é isso que o painel acrescenta ao chat.</p>
+<p class="text-xs text-neutral-400 mb-6 px-1">📊 <strong>Como ler:</strong> a janela tem a barra de título (3 bolinhas) e cards independentes. Cada card é uma fonte: sono, peso, intake, pressêo, HRV. As mini-barras mostram a <em>tendência</em>, nêo só o número de hoje — é isso que o painel acrescenta ao chat.</p>
 <!-- COPY-RUN: o deep-link -->
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
 <div class="px-5 py-3 border-b border-dark-600 flex items-center justify-between">
@@ -318,18 +318,18 @@
 <span class="text-xs text-neutral-500 font-mono">URL</span>
 </div>
 <div class="p-5">
-<p class="text-xs text-neutral-400 mb-3"><strong class="text-purple-400">Objetivo:</strong> abrir o dashboard ao vivo autenticado. No Telegram você só manda <code class="font-mono bg-dark-700 px-1 rounded">/healthdb</code> e o coach devolve este botão; o link em si é assim:</p>
+<p class="text-xs text-neutral-400 mb-3"><strong class="text-purple-400">Objetivo:</strong> abrir o dashboard ao vivo autenticado. No Telegram você só manda <code class="font-mono bg-dark-700 px-1 rounded">/healthdb</code> e o coach devolve este botêo; o link em si é assim:</p>
 <pre class="bg-dark-900 rounded-lg p-4 overflow-x-auto text-sm border border-dark-700"><code class="font-mono text-neutral-300">https://&lt;seu-host&gt;/healthdb?token=&lt;DASHBOARD_TOKEN&gt;</code></pre>
 <p class="text-xs text-neutral-400 mt-3"><strong class="text-emerald-400">Como verificar:</strong> ao abrir, o painel carrega; recarregue a página e repare que o <code class="font-mono bg-dark-700 px-1 rounded">?token=...</code> <strong>some da URL</strong> — ele migrou para um cookie HttpOnly no 1º load. Se o painel continuar aberto sem o token na barra, deu certo.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Por que um link, e não uma senha</h3>
-<p class="text-neutral-300 text-sm">O token vai <strong>uma vez</strong> na URL e na sequência some — fica só no cookie HttpOnly. Você não digita nada, e o segredo não fica pendurado no histórico do navegador depois do 1º load. É conveniência sem deixar a porta destrancada.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Por que um link, e nêo uma senha</h3>
+<p class="text-neutral-300 text-sm">O token vai <strong>uma vez</strong> na URL e na sequência some — fica só no cookie HttpOnly. Você nêo digita nada, e o segredo nêo fica pendurado no histórico do navegador depois do 1º load. É conveniência sem deixar a porta destrancada.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-purple-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">/healthdb</div><p class="text-xs text-neutral-400">O comando que gera o botão do painel.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">/healthdb</div><p class="text-xs text-neutral-400">O comando que gera o botêo do painel.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Deep-link</div><p class="text-xs text-neutral-400">Abre direto e já autenticado.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Token → cookie</div><p class="text-xs text-neutral-400">Some da URL no 1º load.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Mesma verdade</div><p class="text-xs text-neutral-400">Lê o mesmo Supabase do coach.</p></div>
@@ -350,9 +350,9 @@
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p1">O card mais importante do painel é o <strong class="text-purple-400">Sleep &amp; Recovery</strong>: os últimos 7 dias de sono e recuperação, lado a lado. Um número isolado mente; sete dias <strong class="text-purple-400">mostram o padrão</strong> — se você está acumulando dívida de sono ou se recuperou. É o mesmo dado que entra no snapshot do coach, agora desenhado.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p1">O card mais importante do painel é o <strong class="text-purple-400">Sleep &amp; Recovery</strong>: os últimos 7 dias de sono e recuperaçêo, lado a lado. Um número isolado mente; sete dias <strong class="text-purple-400">mostram o padrêo</strong> — se você está acumulando dívida de sono ou se recuperou. É o mesmo dado que entra no snapshot do coach, agora desenhado.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
-<svg aria-label="Sete dias de sono e recuperação: barras de horas de sono com a porcentagem de recuperação marcada acima de cada dia, mostrando uma noite ruim no meio e recuperação no fim da semana" class="w-full h-auto" role="img" viewbox="0 0 1000 280">
+<svg aria-label="Sete dias de sono e recuperaçêo: barras de horas de sono com a porcentagem de recuperaçêo marcada acima de cada dia, mostrando uma noite ruim no meio e recuperaçêo no fim da semana" class="w-full h-auto" role="img" viewbox="0 0 1000 280">
 <defs>
 <lineargradient id="m34a-grad" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c084fc"></stop><stop offset="1" stop-color="#a855f7"></stop></lineargradient>
 <filter height="180%" id="m34a-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -377,21 +377,21 @@
 <g fill="#7dd3fc" font-family="Inter,sans-serif" font-size="11" text-anchor="middle">
 <text x="113" y="158">62%</text><text x="241" y="140">70%</text><text fill="#fda4af" x="369" y="186">48%</text><text x="497" y="166">58%</text><text x="625" y="130">80%</text><text x="753" y="152">66%</text><text x="881" y="140">71%</text>
 </g>
-<text fill="#c084fc" font-family="Inter,sans-serif" font-size="14" font-weight="600" x="60" y="40">Sono (barra roxa) × Recuperação % (linha ciano) · 7 dias</text>
+<text fill="#c084fc" font-family="Inter,sans-serif" font-size="14" font-weight="600" x="60" y="40">Sono (barra roxa) × Recuperaçêo % (linha ciano) · 7 dias</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> a barra roxa é quanto você <em>dormiu</em>; a linha ciano é como você <em>recuperou</em>. Note a quarta-feira (barra vermelha, 5h30 → recovery 48%): noite curta puxa a recuperação pra baixo. A sexta dormiu mais e recuperou a 80%. O painel mostra a relação, não números soltos.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> a barra roxa é quanto você <em>dormiu</em>; a linha ciano é como você <em>recuperou</em>. Note a quarta-feira (barra vermelha, 5h30 → recovery 48%): noite curta puxa a recuperaçêo pra baixo. A sexta dormiu mais e recuperou a 80%. O painel mostra a relaçêo, nêo números soltos.</p>
 </div>
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-purple-400 mb-3 flex items-center"><span class="mr-2">🔎</span> O que olhar nesse card</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>A <strong>tendência</strong> da semana, não o dia: 7 dias dizem se você está pagando ou acumulando dívida de sono.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>A <strong>tendência</strong> da semana, nêo o dia: 7 dias dizem se você está pagando ou acumulando dívida de sono.</span></li>
 <li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>Os <strong>vales</strong> (dias vermelhos) e o que veio antes: jantar tarde, álcool, treino pesado à noite.</span></li>
-<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>Se a recuperação <strong>sobe depois</strong> de uma boa noite — confirma que o sono é a sua maior alavanca.</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span>Se a recuperaçêo <strong>sobe depois</strong> de uma boa noite — confirma que o sono é a sua maior alavanca.</span></li>
 </ul>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-purple-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">7 dias</div><p class="text-xs text-neutral-400">A janela que revela o padrão.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">7 dias</div><p class="text-xs text-neutral-400">A janela que revela o padrêo.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Sono × recovery</div><p class="text-xs text-neutral-400">Barra e linha contam a mesma história.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Vales</div><p class="text-xs text-neutral-400">O dia ruim aponta a causa do dia anterior.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Mesmo dado</div><p class="text-xs text-neutral-400">É o que o coach usa no snapshot.</p></div>
@@ -412,7 +412,7 @@
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p1">Peso, intake (o que você comeu) e vitals (pressão, HRV, frequência de repouso) só fazem sentido <strong class="text-purple-400">ao longo do tempo</strong>. O peso de hoje pode ser água; a <strong class="text-purple-400">linha</strong> de duas semanas é a verdade. O dashboard plota essas tendências pra você ver a inclinação, não o ruído do dia.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p1">Peso, intake (o que você comeu) e vitals (pressêo, HRV, frequência de repouso) só fazem sentido <strong class="text-purple-400">ao longo do tempo</strong>. O peso de hoje pode ser água; a <strong class="text-purple-400">linha</strong> de duas semanas é a verdade. O dashboard plota essas tendências pra você ver a inclinaçêo, nêo o ruído do dia.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-3 overflow-hidden">
 <svg aria-label="Tendência de peso ao longo de duas semanas, caindo de 78,5 kg para 75,0 kg numa linha descendente suave, com a faixa de meta marcada" class="w-full h-auto" role="img" viewbox="0 0 1000 260">
 <defs>
@@ -441,7 +441,7 @@
 </g>
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="14" font-weight="600" x="60" y="34">Peso · 14 dias · −3,5 kg</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> ignore se um ponto sobe um pouco (água, sal). O que importa é a <em>inclinação</em>: a linha desce de 78,5 para 75,0 kg e entra na faixa de meta (ciano). Tendência descendente suave &gt; obsessão com o número diário.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> ignore se um ponto sobe um pouco (água, sal). O que importa é a <em>inclinaçêo</em>: a linha desce de 78,5 para 75,0 kg e entra na faixa de meta (ciano). Tendência descendente suave &gt; obsessêo com o número diário.</p>
 </div>
 <!-- COPY-RUN: conferir a tendência no banco -->
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
@@ -462,7 +462,7 @@
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ Ler tendência</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Olhar a inclinação de 7–14 dias.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Olhar a inclinaçêo de 7–14 dias.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Cruzar peso ↓ com intake e sono da semana.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Esperar a linha antes de mudar a estratégia.</span></li>
 </ul>
@@ -478,10 +478,10 @@
 </div>
 <h3 class="text-lg font-semibold mb-3 text-purple-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Inclinação</div><p class="text-xs text-neutral-400">A direção da linha &gt; o ponto de hoje.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Ruído</div><p class="text-xs text-neutral-400">Água e sal mexem no dia, não na semana.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Inclinaçêo</div><p class="text-xs text-neutral-400">A direçêo da linha &gt; o ponto de hoje.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Ruído</div><p class="text-xs text-neutral-400">Água e sal mexem no dia, nêo na semana.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Intake</div><p class="text-xs text-neutral-400">O que entrou: calorias e macros.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Vitals</div><p class="text-xs text-neutral-400">Pressão, HRV, RHR ao longo do tempo.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Vitals</div><p class="text-xs text-neutral-400">Pressêo, HRV, RHR ao longo do tempo.</p></div>
 </div>
 <div class="flex justify-start mt-6">
 <button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
@@ -495,24 +495,24 @@
 <div class="flex items-center justify-between mb-6 gap-4">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span>
-<h2 class="text-2xl font-bold">📖 Ler como história, não como número solto</h2>
+<h2 class="text-2xl font-bold">📖 Ler como história, nêo como número solto</h2>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p1">Um número sozinho — "recovery 48%" — não ensina nada. A <strong class="text-purple-400">história</strong> ensina: <em>por que</em> caiu, <em>o que</em> mudou, <em>o que</em> fazer. O dashboard mostra os números; você (e o coach) os transforma em narrativa. Ler o painel é perguntar "qual é a história desta semana?".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p1">Um número sozinho — "recovery 48%" — nêo ensina nada. A <strong class="text-purple-400">história</strong> ensina: <em>por que</em> caiu, <em>o que</em> mudou, <em>o que</em> fazer. O dashboard mostra os números; você (e o coach) os transforma em narrativa. Ler o painel é perguntar "qual é a história desta semana?".</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
 <h4 class="font-bold text-red-400 mb-4">✗ Número solto</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Recovery 48%." E daí? Não diz a causa nem o próximo passo.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Peso 75,4." Subiu ou desceu? Em relação a quê?</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Recovery 48%." E daí? Nêo diz a causa nem o próximo passo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Peso 75,4." Subiu ou desceu? Em relaçêo a quê?</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Olhar um dado, sentir culpa, fechar o painel.</span></li>
 </ul>
 </div>
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
 <h4 class="font-bold text-purple-400 mb-4">✓ Como história</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>"Caiu pra 48% <strong>porque</strong> jantei tarde + vinho; <strong>amanhã</strong> janto cedo."</span></li>
+<li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>"Caiu pra 48% <strong>porque</strong> jantei tarde + vinho; <strong>amanhê</strong> janto cedo."</span></li>
 <li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>"Peso desce há 10 dias; o que mudou foi parar de comer às 19h."</span></li>
 <li class="flex items-start space-x-2"><span class="text-purple-400">✓</span><span>Olhar a semana, entender a causa, ajustar uma coisa.</span></li>
 </ul>
@@ -522,7 +522,7 @@
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Vê o vale</h4><p class="text-sm text-neutral-300">A recuperação despencou na quarta. O número sozinho só assusta.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Vê o vale</h4><p class="text-sm text-neutral-300">A recuperaçêo despencou na quarta. O número sozinho só assusta.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">2</span></div>
@@ -530,11 +530,11 @@
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-purple-500/20 flex items-center justify-center"><span class="text-purple-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Tira a lição</h4><p class="text-sm text-neutral-300">"Jantar tarde + álcool = recovery baixa pra mim." Vira um padrão conhecido.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold mb-1">Tira a liçêo</h4><p class="text-sm text-neutral-300">"Jantar tarde + álcool = recovery baixa pra mim." Vira um padrêo conhecido.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center"><span class="text-emerald-400 font-bold">4</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-emerald-500/30"><h4 class="font-semibold mb-1 text-emerald-400">Ajusta e confirma</h4><p class="text-sm text-neutral-300">Janta cedo na quinta; sexta a recuperação volta a 80%. A história fechou — e ensinou um botão seu.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-emerald-500/30"><h4 class="font-semibold mb-1 text-emerald-400">Ajusta e confirma</h4><p class="text-sm text-neutral-300">Janta cedo na quinta; sexta a recuperaçêo volta a 80%. A história fechou — e ensinou um botêo seu.</p></div>
 </div>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-purple-400">Conceitos-chave</h3>
@@ -542,7 +542,7 @@
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Por quê</div><p class="text-xs text-neutral-400">A causa por trás do número.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">O que mudou</div><p class="text-xs text-neutral-400">A variável que moveu a linha.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Narrativa</div><p class="text-xs text-neutral-400">Número → causa → próximo passo.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Sem culpa</div><p class="text-xs text-neutral-400">Dado é informação, não julgamento.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Sem culpa</div><p class="text-xs text-neutral-400">Dado é informaçêo, nêo julgamento.</p></div>
 </div>
 <div class="flex justify-start mt-6">
 <button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
@@ -560,13 +560,13 @@
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p1">O painel mostra dado de saúde — sensível. Quem protege é o <strong class="text-purple-400">DASHBOARD_TOKEN</strong>: uma chave secreta no seu <code class="font-mono text-sm bg-dark-700 px-1 rounded">~/.env</code> que <em>destranca</em> o dashboard. Sem o token certo, a página não abre. E o token nunca fica exposto: depois do 1º load ele vive só no <strong class="text-purple-400">cookie HttpOnly</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p1">O painel mostra dado de saúde — sensível. Quem protege é o <strong class="text-purple-400">DASHBOARD_TOKEN</strong>: uma chave secreta no seu <code class="font-mono text-sm bg-dark-700 px-1 rounded">~/.env</code> que <em>destranca</em> o dashboard. Sem o token certo, a página nêo abre. E o token nunca fica exposto: depois do 1º load ele vive só no <strong class="text-purple-400">cookie HttpOnly</strong>.</p>
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-purple-400 mb-2">🟣 Novo aqui?</p>
 <ul class="space-y-2 text-sm text-neutral-300">
 <li><strong>DASHBOARD_TOKEN</strong> — uma das chaves do <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code> (a tabela do README diz: "Gates the web dashboard"). É o segredo que libera o painel.</li>
 <li><strong>~/.env</strong> — arquivo na sua home onde ficam os segredos. Fora do git, nunca versionado.</li>
-<li><strong>HttpOnly</strong> — o cookie existe para o servidor, mas o JavaScript da página não lê. Reduz o risco se algum script malicioso rodar na aba.</li>
+<li><strong>HttpOnly</strong> — o cookie existe para o servidor, mas o JavaScript da página nêo lê. Reduz o risco se algum script malicioso rodar na aba.</li>
 </ul>
 </div>
 <!-- SVG: token -> cookie -->
@@ -592,7 +592,7 @@
 </g>
 <text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="500" y="178">o segredo aparece uma única vez na URL e some assim que vira cookie</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> da esquerda pra direita é o caminho do token: nasce no <code class="font-mono">~/.env</code>, vai uma vez na URL, é guardado no cookie HttpOnly (caixa roxa) e a URL fica limpa (caixa verde). Depois disso, o segredo não está mais visível na barra de endereço.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> da esquerda pra direita é o caminho do token: nasce no <code class="font-mono">~/.env</code>, vai uma vez na URL, é guardado no cookie HttpOnly (caixa roxa) e a URL fica limpa (caixa verde). Depois disso, o segredo nêo está mais visível na barra de endereço.</p>
 </div>
 <!-- COPY-RUN: gerar um token forte -->
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
@@ -618,7 +618,7 @@
 <h3 class="text-lg font-semibold mb-3 text-purple-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">DASHBOARD_TOKEN</div><p class="text-xs text-neutral-400">A chave que destranca o painel.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">HttpOnly</div><p class="text-xs text-neutral-400">Cookie que o JS não lê.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">HttpOnly</div><p class="text-xs text-neutral-400">Cookie que o JS nêo lê.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">~/.env</div><p class="text-xs text-neutral-400">Segredo fora do git.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Vazou? Troca</div><p class="text-xs text-neutral-400">Gere outro token e atualize.</p></div>
 </div>
@@ -638,40 +638,40 @@
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p1">O coach faz a revisão da <strong class="text-purple-400">manhã</strong> (diária). O dashboard é pra revisão da <strong class="text-purple-400">semana</strong>: uma vez por semana, abra o <code class="font-mono text-sm bg-dark-700 px-1 rounded">/healthdb</code> com calma e leia as quatro tendências como um relatório. Cinco minutos transformam dados acumulados em decisão.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p1">O coach faz a revisêo da <strong class="text-purple-400">manhê</strong> (diária). O dashboard é pra revisêo da <strong class="text-purple-400">semana</strong>: uma vez por semana, abra o <code class="font-mono text-sm bg-dark-700 px-1 rounded">/healthdb</code> com calma e leia as quatro tendências como um relatório. Cinco minutos transformam dados acumulados em decisêo.</p>
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">✅</span> Checklist da revisão semanal</h3>
+<h3 class="text-lg font-semibold text-purple-400 mb-4 flex items-center"><span class="mr-2">✅</span> Checklist da revisêo semanal</h3>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
 <div class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">①</span><span class="text-neutral-300"><strong>Sono &amp; recovery</strong> — a média subiu ou desceu? Onde foi o vale e por quê?</span></div>
-<div class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">②</span><span class="text-neutral-300"><strong>Peso</strong> — a inclinação de 14 dias segue na direção da meta?</span></div>
+<div class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">②</span><span class="text-neutral-300"><strong>Peso</strong> — a inclinaçêo de 14 dias segue na direçêo da meta?</span></div>
 <div class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">③</span><span class="text-neutral-300"><strong>Intake</strong> — proteína batendo? Janta cedo na maioria dos dias?</span></div>
-<div class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">④</span><span class="text-neutral-300"><strong>Vitals</strong> — pressão estável? HRV/RHR melhorando?</span></div>
+<div class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">④</span><span class="text-neutral-300"><strong>Vitals</strong> — pressêo estável? HRV/RHR melhorando?</span></div>
 <div class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">⑤</span><span class="text-neutral-300"><strong>Suplementos</strong> — aderência da semana ok?</span></div>
-<div class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">⑥</span><span class="text-neutral-300"><strong>1 ajuste</strong> — escolha UMA mudança pra próxima semana, não dez.</span></div>
+<div class="flex items-start space-x-2"><span class="text-purple-400 mt-0.5">⑥</span><span class="text-neutral-300"><strong>1 ajuste</strong> — escolha UMA mudança pra próxima semana, nêo dez.</span></div>
 </div>
 </div>
-<!-- COPY-RUN: atualizar vitals antes da revisão -->
+<!-- COPY-RUN: atualizar vitals antes da revisêo -->
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
 <div class="px-5 py-3 border-b border-dark-600 flex items-center justify-between">
 <span class="text-sm font-semibold text-purple-400">▶ Copie e rode — atualizar os vitals antes de revisar</span>
 <span class="text-xs text-neutral-500 font-mono">terminal</span>
 </div>
 <div class="p-5">
-<p class="text-xs text-neutral-400 mb-3"><strong class="text-purple-400">Objetivo:</strong> garantir que a recuperação e o sono da semana inteira já estão no banco antes de você abrir o painel.</p>
+<p class="text-xs text-neutral-400 mb-3"><strong class="text-purple-400">Objetivo:</strong> garantir que a recuperaçêo e o sono da semana inteira já estêo no banco antes de você abrir o painel.</p>
 <pre class="bg-dark-900 rounded-lg p-4 overflow-x-auto text-sm border border-dark-700"><code class="font-mono text-neutral-300">python3 agent/scripts/whoop-sync.py</code></pre>
-<p class="text-xs text-neutral-400 mt-3"><strong class="text-emerald-400">Como verificar:</strong> o script escreve <code class="font-mono bg-dark-700 px-1 rounded">recovery_pct</code>, <code class="font-mono bg-dark-700 px-1 rounded">hrv_ms</code>, <code class="font-mono bg-dark-700 px-1 rounded">resting_hr</code> e <code class="font-mono bg-dark-700 px-1 rounded">sleep_hours</code> na tabela <code class="font-mono bg-dark-700 px-1 rounded">vitals</code>. Rodar de novo é idempotente (não duplica). Depois, o card Sleep &amp; Recovery do <code class="font-mono bg-dark-700 px-1 rounded">/healthdb</code> mostra a semana completa.</p>
+<p class="text-xs text-neutral-400 mt-3"><strong class="text-emerald-400">Como verificar:</strong> o script escreve <code class="font-mono bg-dark-700 px-1 rounded">recovery_pct</code>, <code class="font-mono bg-dark-700 px-1 rounded">hrv_ms</code>, <code class="font-mono bg-dark-700 px-1 rounded">resting_hr</code> e <code class="font-mono bg-dark-700 px-1 rounded">sleep_hours</code> na tabela <code class="font-mono bg-dark-700 px-1 rounded">vitals</code>. Rodar de novo é idempotente (nêo duplica). Depois, o card Sleep &amp; Recovery do <code class="font-mono bg-dark-700 px-1 rounded">/healthdb</code> mostra a semana completa.</p>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Um ajuste por vez</h3>
-<p class="text-neutral-300 text-sm">A revisão semanal não é pra mudar tudo. Escolha <strong>um</strong> botão (jantar mais cedo, cortar café à tarde, dormir 30 min antes) e teste por sete dias. Na próxima revisão, a tendência confirma — ou não. É assim que você aprende os <em>seus</em> botões sem virar uma planilha de culpa.</p>
+<p class="text-neutral-300 text-sm">A revisêo semanal nêo é pra mudar tudo. Escolha <strong>um</strong> botêo (jantar mais cedo, cortar café à tarde, dormir 30 min antes) e teste por sete dias. Na próxima revisêo, a tendência confirma — ou nêo. É assim que você aprende os <em>seus</em> botões sem virar uma planilha de culpa.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-purple-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Ritmo semanal</div><p class="text-xs text-neutral-400">Manhã = coach; semana = painel.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Ritmo semanal</div><p class="text-xs text-neutral-400">Manhê = coach; semana = painel.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">4 tendências</div><p class="text-xs text-neutral-400">Sono, peso, intake, vitals.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">1 ajuste</div><p class="text-xs text-neutral-400">Uma mudança por semana, testável.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Idempotente</div><p class="text-xs text-neutral-400">Re-rodar o sync não duplica.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-purple-400 font-bold text-sm mb-1">Idempotente</div><p class="text-xs text-neutral-400">Re-rodar o sync nêo duplica.</p></div>
 </div>
 <div class="flex justify-start mt-6">
 <button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
@@ -715,12 +715,12 @@
 <text fill="#7dd3fc" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="262">o resultado vira o novo dado — o ciclo gira toda semana</text>
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="500" y="36">O loop que fecha o curso</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> três caixas, um ciclo. <strong>Dado</strong> (painel) → <strong>Ajuste</strong> (uma mudança pequena) → <strong>Resultado</strong> (verde, a meta) → e a seta de baixo devolve ao Dado. Cada volta é uma semana. O segredo do −3,5 kg não foi força de vontade: foi o ciclo girando.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> três caixas, um ciclo. <strong>Dado</strong> (painel) → <strong>Ajuste</strong> (uma mudança pequena) → <strong>Resultado</strong> (verde, a meta) → e a seta de baixo devolve ao Dado. Cada volta é uma semana. O segredo do −3,5 kg nêo foi força de vontade: foi o ciclo girando.</p>
 </div>
 <div class="space-y-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-sm"><span class="text-purple-400 font-semibold">Dado</span> <span class="text-neutral-300">— o painel mostrou recuperação caindo nos dias de jantar tarde e o peso travado.</span></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-sm"><span class="text-purple-400 font-semibold">Dado</span> <span class="text-neutral-300">— o painel mostrou recuperaçêo caindo nos dias de jantar tarde e o peso travado.</span></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-sm"><span class="text-purple-400 font-semibold">Ajuste</span> <span class="text-neutral-300">— parar de comer por volta das 19h e ir pra cama <strong>cheio</strong> (sem fome), em vez de cortar comida no susto.</span></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-emerald-500/30 text-sm"><span class="text-emerald-400 font-semibold">Resultado</span> <span class="text-neutral-300">— <strong>−3,5 kg no sprint sem passar fome</strong>; recuperação mais alta e estável. Esse resultado vira o dado da semana seguinte.</span></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-emerald-500/30 text-sm"><span class="text-emerald-400 font-semibold">Resultado</span> <span class="text-neutral-300">— <strong>−3,5 kg no sprint sem passar fome</strong>; recuperaçêo mais alta e estável. Esse resultado vira o dado da semana seguinte.</span></div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">🏁</span> O curso inteiro em uma frase</h3>
@@ -756,9 +756,9 @@
 <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span> Resumo do módulo</h2>
 <div class="space-y-4 mb-8 text-sm">
 <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">/healthdb abre o painel ao vivo</strong><span class="text-neutral-400"> — deep-link com token; o token vira cookie HttpOnly no 1º load e some da URL.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Sleep &amp; Recovery em 7 dias</strong><span class="text-neutral-400"> — o card mostra o padrão da semana, não um número solto.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Tendências &gt; dia</strong><span class="text-neutral-400"> — peso, intake e vitals só fazem sentido pela inclinação ao longo do tempo.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Ler como história</strong><span class="text-neutral-400"> — número → causa → próximo passo; revisão semanal com 1 ajuste.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Sleep &amp; Recovery em 7 dias</strong><span class="text-neutral-400"> — o card mostra o padrêo da semana, nêo um número solto.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Tendências &gt; dia</strong><span class="text-neutral-400"> — peso, intake e vitals só fazem sentido pela inclinaçêo ao longo do tempo.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Ler como história</strong><span class="text-neutral-400"> — número → causa → próximo passo; revisêo semanal com 1 ajuste.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-neutral-100">Dado → ajuste → resultado</strong><span class="text-neutral-400"> — o ciclo que levou a −3,5 kg sem passar fome. Segurança do painel pelo DASHBOARD_TOKEN.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
@@ -777,7 +777,7 @@
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
 <p>HealthOS — Curso ARCKHÉ · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> · 2026</p>
-<p class="mt-2 text-xs">⚠️ Conteúdo educacional. Não é conselho médico. Consulte profissionais de saúde.</p>
+<p class="mt-2 text-xs">⚠️ Conteúdo educacional. Nêo é conselho médico. Consulte profissionais de saúde.</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -806,7 +806,7 @@
       window.ARCKHÉ.init();
       if (ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-3-4#q1', {
         answer: 1,
-        explain: { 0: 'Não — o autor diz explicitamente "sem passar fome". Cortar à força não foi o caminho.', 1: 'Isso. Ver o dado, ajustar pouco (dormir cheio, parar de comer ~19h) e repetir o ciclo.', 2: 'Não — nada de suplemento mágico; foi o loop dado → ajuste → resultado.' }
+        explain: { 0: 'Nêo — o autor diz explicitamente "sem passar fome". Cortar à força nêo foi o caminho.', 1: 'Isso. Ver o dado, ajustar pouco (dormir cheio, parar de comer ~19h) e repetir o ciclo.', 2: 'Nêo — nada de suplemento mágico; foi o loop dado → ajuste → resultado.' }
       });
     }
   </script>

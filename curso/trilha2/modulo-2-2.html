@@ -192,7 +192,7 @@
 </div>
 </nav>
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Início</a><span>/</span>
 <a class="hover:text-blue-400" href="index.html">Passo a passo</a><span>/</span>
@@ -204,7 +204,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.2</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-4">🗄️ O banco de dados (Supabase)</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Suba o esquema: rodar as <strong class="text-blue-400">migrations</strong>, conhecer as 14 tabelas, ligar o <strong class="text-blue-400">pgvector</strong> (memória), criar o bucket de fotos, trancar com <strong class="text-blue-400">RLS</strong> e testar a conexão. No fim deste módulo o banco está de pé e o coach já teria onde guardar tudo.</p>
+<p class="text-lg text-neutral-400 max-w-3xl">Suba o esquema: rodar as <strong class="text-blue-400">migrations</strong>, conhecer as 14 tabelas, ligar o <strong class="text-blue-400">pgvector</strong> (memória), criar o bucket de fotos, trancar com <strong class="text-blue-400">RLS</strong> e testar a conexêo. No fim deste módulo o banco está de pé e o coach já teria onde guardar tudo.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">7</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~35</div><div class="text-xs text-neutral-400">Minutos</div></div>
@@ -224,14 +224,14 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- TOC -->
 <nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
-<p class="text-neutral-400 mb-2">Seção <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">7</span></p>
+<p class="text-neutral-400 mb-2">Seçêo <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">7</span></p>
 <ol class="space-y-1 text-neutral-400">
 <li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-1">1. Rodar as migrations</a></li>
 <li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-2">2. As 14 tabelas</a></li>
 <li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-3">3. pgvector (memória)</a></li>
 <li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-4">4. Storage bucket</a></li>
 <li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-5">5. RLS (tranca)</a></li>
-<li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-6">6. Testar a conexão</a></li>
+<li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-6">6. Testar a conexêo</a></li>
 <li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-7">7. Seed e dados sensíveis</a></li>
 </ol>
 </nav>
@@ -245,7 +245,7 @@
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">As <strong class="text-blue-400">migrations</strong> são arquivos <code class="font-mono text-xs bg-dark-700 px-1 rounded">.sql</code> versionados em <code class="font-mono text-xs bg-dark-700 px-1 rounded">agent/supabase/migrations/</code> que descrevem o banco inteiro. Empurrá-las pro seu projeto Supabase cria, de uma vez, as <strong class="text-blue-400">14 tabelas</strong> e liga a extensão <strong class="text-blue-400">pgvector</strong> — tudo pela primeira migration, a <code class="font-mono text-xs bg-dark-700 px-1 rounded">0001_init.sql</code>. Você não cria tabela na mão: o esquema vem pronto no blueprint.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">As <strong class="text-blue-400">migrations</strong> sêo arquivos <code class="font-mono text-xs bg-dark-700 px-1 rounded">.sql</code> versionados em <code class="font-mono text-xs bg-dark-700 px-1 rounded">agent/supabase/migrations/</code> que descrevem o banco inteiro. Empurrá-las pro seu projeto Supabase cria, de uma vez, as <strong class="text-blue-400">14 tabelas</strong> e liga a extensêo <strong class="text-blue-400">pgvector</strong> — tudo pela primeira migration, a <code class="font-mono text-xs bg-dark-700 px-1 rounded">0001_init.sql</code>. Você nêo cria tabela na mêo: o esquema vem pronto no blueprint.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-blue-400 mb-2">🟢 Novo aqui?</p>
 <ul class="space-y-2 text-sm text-neutral-300">
@@ -254,7 +254,7 @@
 </ul>
 </div>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Fluxo de migration: arquivos SQL locais passam pela Supabase CLI com db push e chegam ao Postgres na nuvem, que ganha as 14 tabelas e a extensão pgvector" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
+<svg aria-label="Fluxo de migration: arquivos SQL locais passam pela Supabase CLI com db push e chegam ao Postgres na nuvem, que ganha as 14 tabelas e a extensêo pgvector" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
 <lineargradient id="m22a-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
 <filter height="180%" id="m22a-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -273,9 +273,9 @@
 <path d="M480,100 L560,100" marker-end="url(#m22a-ah)"></path>
 <path d="M750,100 L790,100" marker-end="url(#m22a-ah)"></path>
 </g>
-<text fill="#bcd6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="500" y="170">um único `db push` reconstrói o banco inteiro — você nunca cria tabela na mão</text>
+<text fill="#bcd6ff" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="500" y="170">um único `db push` reconstrói o banco inteiro — você nunca cria tabela na mêo</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> da esquerda pra direita, os arquivos SQL viram o banco real. As caixas azuis com glow são onde a ação acontece (a CLI e o resultado); as cianas são origem e destino. O segredo é que o esquema mora em arquivo, não na sua memória.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> da esquerda pra direita, os arquivos SQL viram o banco real. As caixas azuis com glow sêo onde a açêo acontece (a CLI e o resultado); as cianas sêo origem e destino. O segredo é que o esquema mora em arquivo, nêo na sua memória.</p>
 </div>
 <!-- COPY-RUN 1 -->
 <div class="rounded-xl border border-blue-500/30 bg-dark-800 overflow-hidden mb-6">
@@ -310,11 +310,11 @@ supabase db push</code></pre>
 <div class="flex items-center justify-between mb-6 gap-4">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
-<h2 class="text-2xl font-bold">📋 As 14 tabelas — visão geral</h2>
+<h2 class="text-2xl font-bold">📋 As 14 tabelas — visêo geral</h2>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">Cada coisa que você registra vira <strong class="text-blue-400">linha numa tabela</strong>. O esquema cobre as famílias de dados de saúde — comida, treino, peso, composição corporal, cafeína, suplementos, sinais vitais, exames, check-ins, metas e contexto — mais a <strong class="text-blue-400">memória semântica</strong> das mensagens. O diagrama mostra como as fontes alimentam as tabelas e como o coach lê de volta.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">Cada coisa que você registra vira <strong class="text-blue-400">linha numa tabela</strong>. O esquema cobre as famílias de dados de saúde — comida, treino, peso, composiçêo corporal, cafeína, suplementos, sinais vitais, exames, check-ins, metas e contexto — mais a <strong class="text-blue-400">memória semântica</strong> das mensagens. O diagrama mostra como as fontes alimentam as tabelas e como o coach lê de volta.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Modelo de dados: fontes (wearable, fotos, mensagens) escrevem nas tabelas do Supabase; o coach lê o snapshot dessas tabelas para responder" class="w-full h-auto" role="img" viewbox="0 0 1000 320">
 <defs>
@@ -360,7 +360,7 @@ supabase db push</code></pre>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-600"><div class="text-blue-400 font-mono text-xs font-bold mb-1">food_log</div><p class="text-xs text-neutral-400">Comida → macros + flags.</p></div>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-600"><div class="text-blue-400 font-mono text-xs font-bold mb-1">workouts</div><p class="text-xs text-neutral-400">Treinos registrados.</p></div>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-600"><div class="text-blue-400 font-mono text-xs font-bold mb-1">weigh_ins</div><p class="text-xs text-neutral-400">Pesagens (tendência).</p></div>
-<div class="bg-dark-800 rounded-lg p-3 border border-dark-600"><div class="text-blue-400 font-mono text-xs font-bold mb-1">body_comp</div><p class="text-xs text-neutral-400">Composição corporal.</p></div>
+<div class="bg-dark-800 rounded-lg p-3 border border-dark-600"><div class="text-blue-400 font-mono text-xs font-bold mb-1">body_comp</div><p class="text-xs text-neutral-400">Composiçêo corporal.</p></div>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-600"><div class="text-blue-400 font-mono text-xs font-bold mb-1">caffeine</div><p class="text-xs text-neutral-400">Cafeína ao longo do dia.</p></div>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-600"><div class="text-blue-400 font-mono text-xs font-bold mb-1">supplements</div><p class="text-xs text-neutral-400">Suplementos e horários.</p></div>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-600"><div class="text-blue-400 font-mono text-xs font-bold mb-1">vitals</div><p class="text-xs text-neutral-400">PA, recovery, HRV, RHR, sono.</p></div>
@@ -370,7 +370,7 @@ supabase db push</code></pre>
 <div class="bg-dark-800 rounded-lg p-3 border border-dark-600"><div class="text-blue-400 font-mono text-xs font-bold mb-1">context</div><p class="text-xs text-neutral-400">Perfil e contexto fixo.</p></div>
 <div class="bg-dark-800 rounded-lg p-3 border border-blue-500/30"><div class="text-blue-400 font-mono text-xs font-bold mb-1">messages 🧲</div><p class="text-xs text-neutral-400">Memória semântica (vetor).</p></div>
 </div>
-<p class="text-xs text-neutral-500 mb-6">Essas 12 famílias de dados + tabelas de apoio (como <code class="font-mono bg-dark-700 px-1 rounded">coach_summary</code>, que guarda a recuperação e a sua causa) completam as <strong class="text-blue-400">14 tabelas</strong> que a migration cria.</p>
+<p class="text-xs text-neutral-500 mb-6">Essas 12 famílias de dados + tabelas de apoio (como <code class="font-mono bg-dark-700 px-1 rounded">coach_summary</code>, que guarda a recuperaçêo e a sua causa) completam as <strong class="text-blue-400">14 tabelas</strong> que a migration cria.</p>
 <h3 class="text-lg font-semibold mb-3 text-blue-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Tudo é linha</div><p class="text-xs text-neutral-400">Cada registro vira uma linha numa tabela.</p></div>
@@ -394,10 +394,10 @@ supabase db push</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1">A migration <code class="font-mono text-xs bg-dark-700 px-1 rounded">0001_init.sql</code> liga o <strong class="text-blue-400">pgvector</strong> antes de criar as tabelas. É ele que dá ao banco a capacidade de guardar a <strong class="text-blue-400">memória semântica</strong> — buscar mensagens passadas por significado, não por palavra exata.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1">A migration <code class="font-mono text-xs bg-dark-700 px-1 rounded">0001_init.sql</code> liga o <strong class="text-blue-400">pgvector</strong> antes de criar as tabelas. É ele que dá ao banco a capacidade de guardar a <strong class="text-blue-400">memória semântica</strong> — buscar mensagens passadas por significado, nêo por palavra exata.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-blue-400 mb-2">🟢 Novo aqui? O que é pgvector</p>
-<p class="text-sm text-neutral-300"><strong>pgvector</strong> é uma extensão do PostgreSQL que adiciona um tipo de coluna novo: <code class="font-mono text-xs bg-dark-700 px-1 rounded">vector</code>. Cada mensagem vira um <strong>embedding</strong> (uma lista de números que representa o <em>significado</em> do texto). O pgvector compara esses vetores e acha o que é <em>parecido em sentido</em> — assim o coach "lembra" de quando você falou de sono, mesmo sem a palavra "sono" aparecer.</p>
+<p class="text-sm text-neutral-300"><strong>pgvector</strong> é uma extensêo do PostgreSQL que adiciona um tipo de coluna novo: <code class="font-mono text-xs bg-dark-700 px-1 rounded">vector</code>. Cada mensagem vira um <strong>embedding</strong> (uma lista de números que representa o <em>significado</em> do texto). O pgvector compara esses vetores e acha o que é <em>parecido em sentido</em> — assim o coach "lembra" de quando você falou de sono, mesmo sem a palavra "sono" aparecer.</p>
 </div>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Memória semântica: texto vira embedding, é guardado como vetor pelo pgvector, e a busca por similaridade traz as mensagens parecidas em significado" class="w-full h-auto" role="img" viewbox="0 0 1000 180">
@@ -424,12 +424,12 @@ supabase db push</code></pre>
 <p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> o texto vira números (embedding), o pgvector os guarda e depois compara por <em>distância</em>. Quanto mais perto dois vetores, mais parecido o significado — é assim que a memória recupera o passado relevante.</p>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🔌</span> Você não liga na mão</h3>
-<p class="text-neutral-300 text-sm">Não precisa rodar nenhum comando extra: o <code class="font-mono text-xs bg-dark-700 px-1 rounded">create extension vector</code> já está dentro da <code class="font-mono text-xs bg-dark-700 px-1 rounded">0001_init.sql</code>. Quando você fez o <code class="font-mono text-xs bg-dark-700 px-1 rounded">db push</code> do Tópico 1, o pgvector já ficou ligado. Aqui é só entender <em>por que</em> ele existe.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🔌</span> Você nêo liga na mêo</h3>
+<p class="text-neutral-300 text-sm">Nêo precisa rodar nenhum comando extra: o <code class="font-mono text-xs bg-dark-700 px-1 rounded">create extension vector</code> já está dentro da <code class="font-mono text-xs bg-dark-700 px-1 rounded">0001_init.sql</code>. Quando você fez o <code class="font-mono text-xs bg-dark-700 px-1 rounded">db push</code> do Tópico 1, o pgvector já ficou ligado. Aqui é só entender <em>por que</em> ele existe.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-blue-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">pgvector</div><p class="text-xs text-neutral-400">Extensão que guarda vetores no Postgres.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">pgvector</div><p class="text-xs text-neutral-400">Extensêo que guarda vetores no Postgres.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Embedding</div><p class="text-xs text-neutral-400">Números que representam o significado.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Similaridade</div><p class="text-xs text-neutral-400">Acha o parecido por distância.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Já vem ligado</div><p class="text-xs text-neutral-400">A 0001_init.sql faz isso por você.</p></div>
@@ -450,33 +450,33 @@ supabase db push</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">As tabelas guardam números e texto; as <strong class="text-blue-400">fotos</strong> (comida, exames, corpo) vão para um <strong class="text-blue-400">bucket</strong> de storage. O HealthOS usa um bucket chamado <code class="font-mono text-xs bg-dark-700 px-1 rounded">health-assets</code>, criado por um único comando — e ele é <strong class="text-blue-400">privado</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">As tabelas guardam números e texto; as <strong class="text-blue-400">fotos</strong> (comida, exames, corpo) vêo para um <strong class="text-blue-400">bucket</strong> de storage. O HealthOS usa um bucket chamado <code class="font-mono text-xs bg-dark-700 px-1 rounded">health-assets</code>, criado por um único comando — e ele é <strong class="text-blue-400">privado</strong>.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-blue-400 mb-2">🟢 Novo aqui?</p>
 <p class="text-sm text-neutral-300"><strong>Bucket</strong> — é uma "pasta" de armazenamento de arquivos no Supabase, separada das tabelas. <strong>Privado</strong> significa que ninguém acessa um arquivo pela URL pública; só o servidor, com a chave certa, gera um link temporário pra ler.</p>
 </div>
 <!-- COPY-RUN 2 -->
 <div class="rounded-xl border border-blue-500/30 bg-dark-800 overflow-hidden mb-6">
-<div class="px-4 py-3 bg-blue-500/10 border-b border-blue-500/30 text-sm"><span class="font-semibold text-blue-400">🎯 Objetivo:</span> <span class="text-neutral-300">criar o bucket privado <code class="font-mono bg-dark-900 px-1 rounded">health-assets</code> onde as fotos vão morar.</span></div>
+<div class="px-4 py-3 bg-blue-500/10 border-b border-blue-500/30 text-sm"><span class="font-semibold text-blue-400">🎯 Objetivo:</span> <span class="text-neutral-300">criar o bucket privado <code class="font-mono bg-dark-900 px-1 rounded">health-assets</code> onde as fotos vêo morar.</span></div>
 <pre class="p-4 overflow-x-auto text-sm bg-dark-900 leading-relaxed"><code class="font-mono text-neutral-100"># um comando cria o bucket PRIVADO de fotos
 python3 agent/scripts/db.py mkbucket health-assets</code></pre>
-<div class="px-4 py-3 bg-dark-700 border-t border-dark-600 text-xs text-neutral-300"><span class="font-semibold text-blue-400">✅ Como verificar:</span> no painel do Supabase, em <em>Storage</em>, o bucket <code class="font-mono bg-dark-900 px-1 rounded">health-assets</code> aparece marcado como <strong>Private</strong> (não público). Rodar de novo é seguro — não duplica.</div>
+<div class="px-4 py-3 bg-dark-700 border-t border-dark-600 text-xs text-neutral-300"><span class="font-semibold text-blue-400">✅ Como verificar:</span> no painel do Supabase, em <em>Storage</em>, o bucket <code class="font-mono bg-dark-900 px-1 rounded">health-assets</code> aparece marcado como <strong>Private</strong> (nêo público). Rodar de novo é seguro — nêo duplica.</div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ Bucket privado (o certo)</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Fotos de saúde não vazam por URL pública.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Fotos de saúde nêo vazam por URL pública.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>O servidor gera links temporários quando precisa.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>É o padrão que o <code class="font-mono text-xs bg-dark-700 px-1 rounded">mkbucket</code> já aplica.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>É o padrêo que o <code class="font-mono text-xs bg-dark-700 px-1 rounded">mkbucket</code> já aplica.</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">✗ Bucket público (não faça)</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Bucket público (nêo faça)</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Qualquer um com a URL veria a foto do seu exame.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Dado de saúde sensível exposto à internet.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Não dá pra "despublicar" o que já vazou.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Nêo dá pra "despublicar" o que já vazou.</span></li>
 </ul>
 </div>
 </div>
@@ -503,13 +503,13 @@ python3 agent/scripts/db.py mkbucket health-assets</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">O esquema liga a <strong class="text-blue-400">RLS (Row-Level Security)</strong> em toda tabela e <strong class="text-blue-400">não cria nenhuma política</strong>. O efeito é radical e simples: a chave pública (<code class="font-mono text-xs bg-dark-700 px-1 rounded">anon</code>) não lê <em>nada</em>; só o servidor, com a chave <code class="font-mono text-xs bg-dark-700 px-1 rounded">service-role</code>, atravessa. É a tranca padrão do HealthOS.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">O esquema liga a <strong class="text-blue-400">RLS (Row-Level Security)</strong> em toda tabela e <strong class="text-blue-400">nêo cria nenhuma política</strong>. O efeito é radical e simples: a chave pública (<code class="font-mono text-xs bg-dark-700 px-1 rounded">anon</code>) nêo lê <em>nada</em>; só o servidor, com a chave <code class="font-mono text-xs bg-dark-700 px-1 rounded">service-role</code>, atravessa. É a tranca padrêo do HealthOS.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-blue-400 mb-2">🟢 Novo aqui? Duas chaves, dois mundos</p>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li><strong>RLS</strong> — recurso do Postgres que decide, linha a linha, quem pode ler/escrever. Sem política liberando, o padrão é negar.</li>
-<li><strong>service-role</strong> — a chave do <em>servidor</em>. Ela <strong>bypassa</strong> a RLS (passa por cima), então o agente lê e escreve normalmente. Vive só no <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code>, nunca no navegador.</li>
-<li><strong>anon</strong> — a chave <em>pública</em>, segura de expor. Com RLS ligada e zero políticas, ela <strong>não lê nada</strong>.</li>
+<li><strong>RLS</strong> — recurso do Postgres que decide, linha a linha, quem pode ler/escrever. Sem política liberando, o padrêo é negar.</li>
+<li><strong>service-role</strong> — a chave do <em>servidor</em>. Ela <strong>bypassa</strong> a RLS (passa por cima), entêo o agente lê e escreve normalmente. Vive só no <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code>, nunca no navegador.</li>
+<li><strong>anon</strong> — a chave <em>pública</em>, segura de expor. Com RLS ligada e zero políticas, ela <strong>nêo lê nada</strong>.</li>
 </ul>
 </div>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
@@ -541,7 +541,7 @@ python3 agent/scripts/db.py mkbucket health-assets</code></pre>
 <!-- anon blocked -->
 <path d="M240,160 C320,160 380,150 422,132" fill="none" stroke="#fb7185" stroke-dasharray="6 5" stroke-width="2.2"></path>
 <g stroke="#fb7185" stroke-width="3"><line x1="455" x2="475" y1="160" y2="180"></line><line x1="475" x2="455" y1="160" y2="180"></line></g>
-<text fill="#fda4af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="360" y="200">anon é barrada na RLS → não lê nada ✗</text>
+<text fill="#fda4af" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="360" y="200">anon é barrada na RLS → nêo lê nada ✗</text>
 </svg>
 <p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> as duas chaves chegam na mesma porta (a RLS). A <code class="font-mono bg-dark-900 px-1 rounded">service-role</code> (verde) passa por cima e chega às tabelas; a <code class="font-mono bg-dark-900 px-1 rounded">anon</code> (vermelho, tracejado) bate no X e volta. Por isso a chave pública é segura de expor.</p>
 </div>
@@ -557,8 +557,8 @@ python3 agent/scripts/db.py mkbucket health-assets</code></pre>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
 <h4 class="font-bold text-red-400 mb-4">✗ anon (pública)</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Não lê nenhuma linha (RLS sem política).</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Não escreve nada.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Nêo lê nenhuma linha (RLS sem política).</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Nêo escreve nada.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Por isso é <strong>segura</strong> de expor se precisar.</span></li>
 </ul>
 </div>
@@ -567,8 +567,8 @@ python3 agent/scripts/db.py mkbucket health-assets</code></pre>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">RLS</div><p class="text-xs text-neutral-400">Ligada em tudo, sem políticas = nega.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">service-role</div><p class="text-xs text-neutral-400">A chave do servidor bypassa a RLS.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">anon</div><p class="text-xs text-neutral-400">A chave pública não lê nada.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Tranca padrão</div><p class="text-xs text-neutral-400">Privado por desenho, sem configurar.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">anon</div><p class="text-xs text-neutral-400">A chave pública nêo lê nada.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Tranca padrêo</div><p class="text-xs text-neutral-400">Privado por desenho, sem configurar.</p></div>
 </div>
 <div class="flex justify-start mt-6">
 <button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
@@ -582,31 +582,31 @@ python3 agent/scripts/db.py mkbucket health-assets</code></pre>
 <div class="flex items-center justify-between mb-6 gap-4">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
-<h2 class="text-2xl font-bold">🔌 Testar a conexão</h2>
+<h2 class="text-2xl font-bold">🔌 Testar a conexêo</h2>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">Antes de seguir pro agente, prove que o servidor fala com o banco. O <code class="font-mono text-xs bg-dark-700 px-1 rounded">db.py</code> é o utilitário de banco do HealthOS; um <code class="font-mono text-xs bg-dark-700 px-1 rounded">select</code> simples confirma que as chaves do <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code> estão certas e que a RLS deixa o servidor passar.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">Antes de seguir pro agente, prove que o servidor fala com o banco. O <code class="font-mono text-xs bg-dark-700 px-1 rounded">db.py</code> é o utilitário de banco do HealthOS; um <code class="font-mono text-xs bg-dark-700 px-1 rounded">select</code> simples confirma que as chaves do <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code> estêo certas e que a RLS deixa o servidor passar.</p>
 <!-- COPY-RUN 3 -->
 <div class="rounded-xl border border-blue-500/30 bg-dark-800 overflow-hidden mb-6">
 <div class="px-4 py-3 bg-blue-500/10 border-b border-blue-500/30 text-sm"><span class="font-semibold text-blue-400">🎯 Objetivo:</span> <span class="text-neutral-300">confirmar que o servidor conecta e lê uma tabela real (<code class="font-mono bg-dark-900 px-1 rounded">goals</code>).</span></div>
 <pre class="p-4 overflow-x-auto text-sm bg-dark-900 leading-relaxed"><code class="font-mono text-neutral-100"># lê as linhas da tabela goals usando a chave service-role do ~/.env
 python3 agent/scripts/db.py select goals</code></pre>
-<div class="px-4 py-3 bg-dark-700 border-t border-dark-600 text-xs text-neutral-300"><span class="font-semibold text-blue-400">✅ Como verificar:</span> ele imprime as suas linhas de <code class="font-mono bg-dark-900 px-1 rounded">goals</code> (ou uma lista vazia <code class="font-mono bg-dark-900 px-1 rounded">[]</code> se você ainda não trocou o seed). Sem erro de conexão/autenticação = chaves e RLS OK. Troque <code class="font-mono bg-dark-900 px-1 rounded">goals</code> por <code class="font-mono bg-dark-900 px-1 rounded">&lt;outra-tabela&gt;</code> pra inspecionar qualquer uma das 14.</div>
+<div class="px-4 py-3 bg-dark-700 border-t border-dark-600 text-xs text-neutral-300"><span class="font-semibold text-blue-400">✅ Como verificar:</span> ele imprime as suas linhas de <code class="font-mono bg-dark-900 px-1 rounded">goals</code> (ou uma lista vazia <code class="font-mono bg-dark-900 px-1 rounded">[]</code> se você ainda nêo trocou o seed). Sem erro de conexêo/autenticaçêo = chaves e RLS OK. Troque <code class="font-mono bg-dark-900 px-1 rounded">goals</code> por <code class="font-mono bg-dark-900 px-1 rounded">&lt;outra-tabela&gt;</code> pra inspecionar qualquer uma das 14.</div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">🧪</span> Se der erro</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span><strong>Falha de autenticação?</strong> A <code class="font-mono text-xs bg-dark-700 px-1 rounded">SUPABASE_SERVICE_ROLE_KEY</code> ou a <code class="font-mono text-xs bg-dark-700 px-1 rounded">SUPABASE_URL</code> no <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code> está errada.</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span><strong>Tabela não existe?</strong> O <code class="font-mono text-xs bg-dark-700 px-1 rounded">db push</code> do Tópico 1 não rodou completo — refaça.</span></li>
-<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span><strong>Lista vazia?</strong> Isso é sucesso de conexão — só falta o seed (Tópico 7).</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span><strong>Falha de autenticaçêo?</strong> A <code class="font-mono text-xs bg-dark-700 px-1 rounded">SUPABASE_SERVICE_ROLE_KEY</code> ou a <code class="font-mono text-xs bg-dark-700 px-1 rounded">SUPABASE_URL</code> no <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code> está errada.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span><strong>Tabela nêo existe?</strong> O <code class="font-mono text-xs bg-dark-700 px-1 rounded">db push</code> do Tópico 1 nêo rodou completo — refaça.</span></li>
+<li class="flex items-start space-x-2"><span class="text-primary mt-1">•</span><span><strong>Lista vazia?</strong> Isso é sucesso de conexêo — só falta o seed (Tópico 7).</span></li>
 </ul>
 </div>
 <!-- Checagem leve opcional -->
 <div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-2-2#q1">
 <p class="font-medium mb-4">✅ Auto-checagem (opcional): por que o <code class="font-mono text-xs bg-dark-700 px-1 rounded">db.py select goals</code> consegue ler, se a RLS está ligada?</p>
 <div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">a) A RLS só vale para escrita, não para leitura</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">a) A RLS só vale para escrita, nêo para leitura</button>
 <button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">b) O script usa a chave service-role, que bypassa a RLS</button>
 <button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">c) A tabela goals é pública</button>
 </div>
@@ -615,9 +615,9 @@ python3 agent/scripts/db.py select goals</code></pre>
 <h3 class="text-lg font-semibold mb-3 text-blue-400 mt-8">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">db.py</div><p class="text-xs text-neutral-400">O utilitário de banco do HealthOS.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">select goals</div><p class="text-xs text-neutral-400">Teste mínimo de conexão.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">select goals</div><p class="text-xs text-neutral-400">Teste mínimo de conexêo.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Lê = OK</div><p class="text-xs text-neutral-400">Chaves e RLS funcionando.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">[] também é OK</div><p class="text-xs text-neutral-400">Conexão certa, só falta o seed.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">[] também é OK</div><p class="text-xs text-neutral-400">Conexêo certa, só falta o seed.</p></div>
 </div>
 <div class="flex justify-start mt-6">
 <button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
@@ -640,7 +640,7 @@ python3 agent/scripts/db.py select goals</code></pre>
 <p class="text-sm font-semibold text-blue-400 mb-2">🟢 Novo aqui?</p>
 <ul class="space-y-2 text-sm text-neutral-300">
 <li><strong>Seed</strong> — dados iniciais que "semeiam" o banco. O exemplo é genérico; o seu, real, vai nas tabelas <code class="font-mono text-xs bg-dark-700 px-1 rounded">goals</code> e <code class="font-mono text-xs bg-dark-700 px-1 rounded">context</code>.</li>
-<li><strong>Fora do git</strong> — o repositório é o blueprint <em>limpo</em>. Seus valores reais ficam só na sua máquina/banco; entram no <code class="font-mono text-xs bg-dark-700 px-1 rounded">.gitignore</code> e nunca são versionados.</li>
+<li><strong>Fora do git</strong> — o repositório é o blueprint <em>limpo</em>. Seus valores reais ficam só na sua máquina/banco; entram no <code class="font-mono text-xs bg-dark-700 px-1 rounded">.gitignore</code> e nunca sêo versionados.</li>
 </ul>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -663,14 +663,14 @@ python3 agent/scripts/db.py select goals</code></pre>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> Dado de saúde é sensível</h3>
-<p class="text-neutral-300 text-sm">Um seed real commitado é um vazamento permanente — o histórico do git guarda tudo. Antes de qualquer <code class="font-mono text-xs bg-dark-700 px-1 rounded">git add</code>, confirme que goals/context reais, <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> preenchido e <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code> estão no <code class="font-mono text-xs bg-dark-700 px-1 rounded">.gitignore</code>. O repositório público deve permanecer o blueprint scrubbed, sem nenhuma informação pessoal.</p>
+<p class="text-neutral-300 text-sm">Um seed real commitado é um vazamento permanente — o histórico do git guarda tudo. Antes de qualquer <code class="font-mono text-xs bg-dark-700 px-1 rounded">git add</code>, confirme que goals/context reais, <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> preenchido e <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code> estêo no <code class="font-mono text-xs bg-dark-700 px-1 rounded">.gitignore</code>. O repositório público deve permanecer o blueprint scrubbed, sem nenhuma informaçêo pessoal.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-blue-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Seed</div><p class="text-xs text-neutral-400">Dados iniciais do banco.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Exemplo → seu</div><p class="text-xs text-neutral-400">Troque 0002 pelas suas metas+context.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Fora do git</div><p class="text-xs text-neutral-400">Seed real e CLAUDE.md não versionam.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Blueprint limpo</div><p class="text-xs text-neutral-400">O repo público não tem dado pessoal.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Fora do git</div><p class="text-xs text-neutral-400">Seed real e CLAUDE.md nêo versionam.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Blueprint limpo</div><p class="text-xs text-neutral-400">O repo público nêo tem dado pessoal.</p></div>
 </div>
 <div class="flex justify-start mt-6">
 <button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
@@ -688,7 +688,7 @@ python3 agent/scripts/db.py select goals</code></pre>
 <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">14 tabelas, uma por família</strong><span class="text-neutral-400"> — comida, treino, peso, vitais, exames, metas, contexto… + a memória semântica em messages.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">pgvector é a memória</strong><span class="text-neutral-400"> — guarda embeddings e busca por significado; já vem ligado pela migration.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Bucket privado + RLS</strong><span class="text-neutral-400"> — fotos em health-assets fechado; RLS ligada sem políticas: só o service-role passa.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Conexão testada e seed seu</strong><span class="text-neutral-400"> — <code class="font-mono text-xs bg-dark-700 px-1 rounded">db.py select goals</code> confirma tudo; seed real e CLAUDE.md ficam fora do git.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Conexêo testada e seed seu</strong><span class="text-neutral-400"> — <code class="font-mono text-xs bg-dark-700 px-1 rounded">db.py select goals</code> confirma tudo; seed real e CLAUDE.md ficam fora do git.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-blue-400 mb-2">Próximo módulo:</h3>
@@ -706,7 +706,7 @@ python3 agent/scripts/db.py select goals</code></pre>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
 <p>HealthOS — Curso ARCKHÉ · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> · 2026</p>
-<p class="mt-2 text-xs">⚠️ Conteúdo educacional. Não é conselho médico. Consulte profissionais de saúde.</p>
+<p class="mt-2 text-xs">⚠️ Conteúdo educacional. Nêo é conselho médico. Consulte profissionais de saúde.</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -735,7 +735,7 @@ python3 agent/scripts/db.py select goals</code></pre>
       window.ARCKHÉ.init();
       if (ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-2-2#q1', {
         answer: 1,
-        explain: { 0: 'Não — a RLS vale para leitura e escrita.', 1: 'Isso. O service-role bypassa a RLS, por isso o servidor lê.', 2: 'Não — nenhuma tabela é pública; a RLS está ligada em todas.' }
+        explain: { 0: 'Nêo — a RLS vale para leitura e escrita.', 1: 'Isso. O service-role bypassa a RLS, por isso o servidor lê.', 2: 'Nêo — nenhuma tabela é pública; a RLS está ligada em todas.' }
       });
     }
   </script>

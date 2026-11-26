@@ -252,7 +252,7 @@
 <li><strong>Macro</strong> — “macronutrient”: protein, carbohydrates, and fat. These are the three numbers the coach tracks day to day.</li>
 </ul>
 </div>
-<!-- SVG 1: pipeline foto → visão → food_log → recovery -->
+<!-- SVG 1: pipeline foto → visêo → food_log → recovery -->
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Pipeline: the plate photo goes through Gemini vision, which estimates macros and flags, writes a row to food_log, and that shows up again in the next day's recovery" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
@@ -343,7 +343,7 @@
 <div class="flex items-start space-x-2"><span class="text-purple-400 mt-1">•</span><span><strong>source</strong> — photo or text, so the coach knows how confident it is.</span></div>
 </div>
 </div>
-<!-- grid ✓/✗ : bom para / não substitui -->
+<!-- grid ✓/✗ : bom para / nêo substitui -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6">
 <h4 class="font-bold text-purple-400 mb-4">✓ Great for</h4>
@@ -398,10 +398,10 @@
 </div>
 <div class="p-5 space-y-3">
 <p class="text-xs text-neutral-500 uppercase tracking-wide">You send</p>
-<pre class="bg-dark-900 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono border border-dark-600">treino: <span class="text-purple-400">&lt;tipo&gt;</span> <span class="text-purple-400">&lt;duração&gt;</span> intensidade <span class="text-purple-400">&lt;baixa|média|alta&gt;</span>
+<pre class="bg-dark-900 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono border border-dark-600">treino: <span class="text-purple-400">&lt;tipo&gt;</span> <span class="text-purple-400">&lt;duraçêo&gt;</span> intensidade <span class="text-purple-400">&lt;baixa|média|alta&gt;</span>
 ex.: treino: push 45min intensidade alta</pre>
 <p class="text-xs text-neutral-500 uppercase tracking-wide">The coach responds</p>
-<pre class="bg-dark-700 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono">Push 45min, intensidade alta — registrado. Põe carbo perto da sessão. ✓</pre>
+<pre class="bg-dark-700 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono">Push 45min, intensidade alta — registrado. Põe carbo perto da sessêo. ✓</pre>
 <div class="text-xs text-neutral-400 bg-purple-500/10 border border-purple-500/30 rounded-lg p-3"><strong class="text-purple-400">How to verify:</strong> send <code class="font-mono bg-dark-700 px-1 rounded">/today</code> and see the workout in the list; or on the server <code class="font-mono bg-dark-700 px-1 rounded">python3 agent/scripts/db.py select workouts --limit 1</code>.</div>
 </div>
 </div>
@@ -502,7 +502,7 @@ ex.: python3 agent/scripts/exercise_clip.py "agachamento búlgaro"</pre>
 </ul>
 </div>
 </div>
-<!-- COPY-RUN correção -->
+<!-- COPY-RUN correçêo -->
 <div class="bg-dark-800 rounded-xl border border-purple-500/30 overflow-hidden mb-6">
 <div class="px-5 py-3 border-b border-dark-600 bg-dark-900/40">
 <p class="text-sm font-semibold text-purple-400">▶ Copy and use in Telegram</p>
@@ -510,8 +510,8 @@ ex.: python3 agent/scripts/exercise_clip.py "agachamento búlgaro"</pre>
 </div>
 <div class="p-5 space-y-3">
 <p class="text-xs text-neutral-500 uppercase tracking-wide">You send</p>
-<pre class="bg-dark-900 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono border border-dark-600">na verdade era <span class="text-purple-400">&lt;correção&gt;</span>
-ex.: na verdade eram 2 ovos, não 3, e tinha azeite</pre>
+<pre class="bg-dark-900 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono border border-dark-600">na verdade era <span class="text-purple-400">&lt;correçêo&gt;</span>
+ex.: na verdade eram 2 ovos, nêo 3, e tinha azeite</pre>
 <p class="text-xs text-neutral-500 uppercase tracking-wide">The coach responds</p>
 <pre class="bg-dark-700 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono">Corrigido: ~30g proteína, gordura um pouco maior. Linha atualizada. ✓</pre>
 <div class="text-xs text-neutral-400 bg-purple-500/10 border border-purple-500/30 rounded-lg p-3"><strong class="text-purple-400">How to verify:</strong> send <code class="font-mono bg-dark-700 px-1 rounded">/today</code> again—the meal appears with the corrected numbers in place of the old ones.</div>
@@ -545,7 +545,7 @@ ex.: na verdade eram 2 ovos, não 3, e tinha azeite</pre>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p1">This is where the loop closes. The late dinner, the glass of wine, the hard workout — all of that goes in as a row today, and <strong class="text-purple-400">comes back tomorrow morning</strong> within recovery. The coach doesn't just show the number: it points to the probable cause, based on what you logged. That's why logging is worth it.</p>
-<!-- SVG 2: loop comida → recuperação → ajuste -->
+<!-- SVG 2: loop comida → recuperaçêo → ajuste -->
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="A closed loop: what you eat and train becomes a data point, the next morning’s recovery changes, and the coach adjusts the day’s advice—which then influences what you eat" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -618,9 +618,9 @@ ex.: na verdade eram 2 ovos, não 3, e tinha azeite</pre>
 </div>
 <div class="p-5 space-y-3">
 <p class="text-xs text-neutral-500 uppercase tracking-wide">You send</p>
-<pre class="bg-dark-900 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono border border-dark-600">pressão <span class="text-purple-400">&lt;sistólica&gt;</span>/<span class="text-purple-400">&lt;diastólica&gt;</span>
+<pre class="bg-dark-900 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono border border-dark-600">pressêo <span class="text-purple-400">&lt;sistólica&gt;</span>/<span class="text-purple-400">&lt;diastólica&gt;</span>
 peso <span class="text-purple-400">&lt;kg&gt;</span>
-ex.: pressão 124/79   ·   peso 78.4</pre>
+ex.: pressêo 124/79   ·   peso 78.4</pre>
 <p class="text-xs text-neutral-500 uppercase tracking-wide">The coach responds</p>
 <pre class="bg-dark-700 text-neutral-300 text-sm rounded-lg p-4 overflow-x-auto font-mono">BP 124/79 registrada (vitals). Peso 78,4kg registrado (weigh_ins). ✓</pre>
 <div class="text-xs text-neutral-400 bg-purple-500/10 border border-purple-500/30 rounded-lg p-3"><strong class="text-purple-400">How to verify:</strong> in the build checklist, “A BP reading writes a <code class="font-mono bg-dark-700 px-1 rounded">vitals</code> row" and "A weight message writes a <code class="font-mono bg-dark-700 px-1 rounded">weigh_ins</code> row"; or <code class="font-mono bg-dark-700 px-1 rounded">python3 agent/scripts/db.py select vitals --limit 1</code>.</div>
@@ -714,7 +714,7 @@ ex.: pressão 124/79   ·   peso 78.4</pre>
       window.ARCKHÉ.init();
       if (ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-3-2#q1', {
         answer: 1,
-        explain: { 0: 'O banco guarda sim — cada foto vira uma linha em food_log.', 1: 'Isso. A foto dá uma estimativa de visão: boa para a direção ao longo do tempo, não para fechar gramatura exata.', 2: 'A IA pode errar e chutar com convicção — por isso você corrige (tópico 5).' }
+        explain: { 0: 'O banco guarda sim — cada foto vira uma linha em food_log.', 1: 'Isso. A foto dá uma estimativa de visêo: boa para a direçêo ao longo do tempo, nêo para fechar gramatura exata.', 2: 'A IA pode errar e chutar com convicçêo — por isso você corrige (tópico 5).' }
       });
     }
   </script>

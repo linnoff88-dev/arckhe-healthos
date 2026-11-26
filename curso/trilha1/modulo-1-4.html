@@ -191,7 +191,7 @@
 </div>
 </nav>
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-emerald-400" href="../../index.html">Início</a><span>/</span>
 <a class="hover:text-emerald-400" href="index.html">Fundamentos</a><span>/</span>
@@ -223,7 +223,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- TOC -->
 <nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
-<p class="text-neutral-400 mb-2">Seção <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">7</span></p>
+<p class="text-neutral-400 mb-2">Seçêo <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">7</span></p>
 <ol class="space-y-1 text-neutral-400">
 <li><a class="ARCKHÉ-toc-link hover:text-emerald-400" href="#topico-1">1. O cérebro (CLAUDE.md)</a></li>
 <li><a class="ARCKHÉ-toc-link hover:text-emerald-400" href="#topico-2">2. Session snapshot</a></li>
@@ -244,39 +244,39 @@
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p1">A "inteligência" do coach não está num código mágico — está num <strong class="text-emerald-400">prompt</strong>: um arquivo de texto chamado <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> que descreve <em>quem é você</em> e <em>como o coach deve falar</em>. É o cérebro carregado no começo de cada turno. Troque o conteúdo dele e você troca o coach.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p1">A "inteligência" do coach nêo está num código mágico — está num <strong class="text-emerald-400">prompt</strong>: um arquivo de texto chamado <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> que descreve <em>quem é você</em> e <em>como o coach deve falar</em>. É o cérebro carregado no começo de cada turno. Troque o conteúdo dele e você troca o coach.</p>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-emerald-400 mb-2">🟢 Novo aqui?</p>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li><strong>LLM</strong> — "Large Language Model", o modelo de IA do tipo que roda atrás do ChatGPT/Claude. Ele não tem acesso à sua vida: só sabe o que você escreve no prompt. Por isso o <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> existe — é onde você conta a ele os seus dados.</li>
+<li><strong>LLM</strong> — "Large Language Model", o modelo de IA do tipo que roda atrás do ChatGPT/Claude. Ele nêo tem acesso à sua vida: só sabe o que você escreve no prompt. Por isso o <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> existe — é onde você conta a ele os seus dados.</li>
 <li><strong>Prompt do sistema</strong> — o texto fixo que vai junto de TODA mensagem, antes da sua pergunta. Define o papel ("você é um coach de saúde"), as regras e o contexto. O coach é, no fundo, um LLM com um prompt muito bem escrito.</li>
 </ul>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p2">O <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> vem como <strong class="text-emerald-400">modelo (template)</strong> no repositório, com lacunas para você preencher. Seis blocos compõem o cérebro: perfil, metas, exames, DNA, restrições e estilo. Abaixo, um trecho <strong>ilustrativo</strong> (não são valores reais — você nunca versiona o seu preenchido):</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p2">O <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> vem como <strong class="text-emerald-400">modelo (template)</strong> no repositório, com lacunas para você preencher. Seis blocos compõem o cérebro: perfil, metas, exames, DNA, restrições e estilo. Abaixo, um trecho <strong>ilustrativo</strong> (nêo sêo valores reais — você nunca versiona o seu preenchido):</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-4 mb-6 overflow-x-auto">
 <p class="text-xs text-emerald-400 font-semibold mb-2">📄 CLAUDE.md — o cérebro do coach (trecho ilustrativo)</p>
 <pre class="text-xs sm:text-sm font-mono text-neutral-300 leading-relaxed"><code># Perfil
-Nome, idade, sexo, altura, peso atual e composição.
+Nome, idade, sexo, altura, peso atual e composiçêo.
 
 # Metas
 - Baixar ApoB; ganhar massa magra; dormir melhor.
 
 # Exames (bloods)
 - ApoB, LDL-C, Lp(a), hs-CRP, HOMA-IR, Vitamina D...
-- (os SEUS valores reais ficam aqui — NÃO versionar)
+- (os SEUS valores reais ficam aqui — NêO versionar)
 
 # Genética (SNPs)
 - CYP1A2: metabolizador rápido de cafeína
-- MTHFR: metilação reduzida -&gt; preferir folato metilado
+- MTHFR: metilaçêo reduzida -&gt; preferir folato metilado
 - VDR: resposta à vitamina D abaixo da média
 
 # Restrições
 - Sem amendoim. Álcool ocasional.
-- NUNCA mexer em medicação; encaminhar ao médico.
+- NUNCA mexer em medicaçêo; encaminhar ao médico.
 
 # Estilo do coach
 - Direto, mecanismo-aware: cita o "porquê" no MEU corpo.
-- Não diagnostica. Marca o que for clínico para o médico.</code></pre>
+- Nêo diagnostica. Marca o que for clínico para o médico.</code></pre>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Por que isso importa</h3>
@@ -305,8 +305,8 @@ Nome, idade, sexo, altura, peso atual e composição.
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p1">O <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> é estável (quem você é). Mas o coach também precisa do <strong class="text-emerald-400">agora</strong>: como você acordou, o que comeu hoje, sua pressão. Isso vem do <strong class="text-emerald-400">session snapshot</strong> — um retrato compacto montado pelo <code class="font-mono text-xs bg-dark-700 px-1 rounded">state.py</code> e lido a cada turno, direto do banco.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p2">O snapshot junta seis coisas: <strong>peso</strong> (tendência), <strong>intake de hoje</strong>, <strong>pressão</strong> (BP), a <strong>recovery de ontem</strong>, o <strong>padrão de sono de 7 dias</strong> e as <strong>metas</strong>. Por isso o coach nunca "adivinha": ele lê o estado atual antes de raciocinar. Abaixo, um exemplo ilustrativo do que o agente vê:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p1">O <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> é estável (quem você é). Mas o coach também precisa do <strong class="text-emerald-400">agora</strong>: como você acordou, o que comeu hoje, sua pressêo. Isso vem do <strong class="text-emerald-400">session snapshot</strong> — um retrato compacto montado pelo <code class="font-mono text-xs bg-dark-700 px-1 rounded">state.py</code> e lido a cada turno, direto do banco.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p2">O snapshot junta seis coisas: <strong>peso</strong> (tendência), <strong>intake de hoje</strong>, <strong>pressêo</strong> (BP), a <strong>recovery de ontem</strong>, o <strong>padrêo de sono de 7 dias</strong> e as <strong>metas</strong>. Por isso o coach nunca "adivinha": ele lê o estado atual antes de raciocinar. Abaixo, um exemplo ilustrativo do que o agente vê:</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-4 mb-6 overflow-x-auto">
 <p class="text-xs text-emerald-400 font-semibold mb-2">📸 SESSION SNAPSHOT (lido a cada turno — números ilustrativos)</p>
 <pre class="text-xs sm:text-sm font-mono text-neutral-300 leading-relaxed"><code>peso        82.1 kg   (tendência ▼ -0.4 / 7d)
@@ -330,7 +330,7 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 <rect fill="#0e1b26" height="48" rx="12" stroke="#38bdf8" stroke-width="2" width="140" x="24" y="96"></rect><text fill="#bfe6ff" text-anchor="middle" x="94" y="118">💬 mensagem</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="94" y="134">você no Telegram</text>
 <g filter="url(#m14a-glow)"><rect fill="#0e2018" height="48" rx="12" stroke="url(#m14a-grad)" stroke-width="2.5" width="150" x="208" y="96"></rect></g><text fill="#34d399" text-anchor="middle" x="283" y="118">⚙️ state.py</text><text fill="#9fe9cf" font-size="11" text-anchor="middle" x="283" y="134">monta o snapshot</text>
 <rect fill="#0e1b26" height="44" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="404" y="20"></rect><text fill="#bfe6ff" text-anchor="middle" x="479" y="40">🗄️ Supabase</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="479" y="56">linhas do banco</text>
-<rect fill="#0e1b26" height="44" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="404" y="176"></rect><text fill="#bfe6ff" text-anchor="middle" x="479" y="196">🧲 memória</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="479" y="212">padrão antigo</text>
+<rect fill="#0e1b26" height="44" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="404" y="176"></rect><text fill="#bfe6ff" text-anchor="middle" x="479" y="196">🧲 memória</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="479" y="212">padrêo antigo</text>
 <rect fill="#0e1b26" height="48" rx="12" stroke="#38bdf8" stroke-width="2" width="150" x="600" y="96"></rect><text fill="#bfe6ff" text-anchor="middle" x="675" y="118">📸 snapshot</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="675" y="134">+ CLAUDE.md</text>
 <g filter="url(#m14a-glow)"><rect fill="#0e2018" height="48" rx="12" stroke="url(#m14a-grad)" stroke-width="2.5" width="170" x="800" y="96"></rect></g><text fill="#34d399" text-anchor="middle" x="885" y="118">🧠 LLM</text><text fill="#9fe9cf" font-size="11" text-anchor="middle" x="885" y="134">raciocina e responde</text>
 </g>
@@ -345,7 +345,7 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </g>
 <text fill="#9fe9cf" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="489" y="232">a resposta volta ao Telegram (linha tracejada)</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> a cada turno o <code class="font-mono">state.py</code> (verde) lê o banco E a memória (ciano), monta o snapshot junto do CLAUDE.md, e só então o LLM raciocina. A linha tracejada é a resposta voltando. O coach sempre parte do estado atual, nunca do nada.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> a cada turno o <code class="font-mono">state.py</code> (verde) lê o banco E a memória (ciano), monta o snapshot junto do CLAUDE.md, e só entêo o LLM raciocina. A linha tracejada é a resposta voltando. O coach sempre parte do estado atual, nunca do nada.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-emerald-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
@@ -370,17 +370,17 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p1">O snapshot mostra o <em>agora</em>. Mas o ouro do coach é lembrar de <strong class="text-emerald-400">semanas atrás</strong> — "da última vez que você bebeu vinho tarde, a recovery caiu pra 48%". Isso não é busca por palavra exata; é busca por <strong class="text-emerald-400">significado</strong>. Esse é o papel da memória semântica (<code class="font-mono text-xs bg-dark-700 px-1 rounded">mem.py recall</code>).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p1">O snapshot mostra o <em>agora</em>. Mas o ouro do coach é lembrar de <strong class="text-emerald-400">semanas atrás</strong> — "da última vez que você bebeu vinho tarde, a recovery caiu pra 48%". Isso nêo é busca por palavra exata; é busca por <strong class="text-emerald-400">significado</strong>. Esse é o papel da memória semântica (<code class="font-mono text-xs bg-dark-700 px-1 rounded">mem.py recall</code>).</p>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-emerald-400 mb-2">🟢 Novo aqui?</p>
 <ul class="space-y-2 text-sm text-neutral-300">
 <li><strong>Embedding</strong> — transformar um texto num vetor de números que captura o seu <em>significado</em>. Frases parecidas viram vetores próximos. Assim "tomei uma taça de vinho ontem" fica perto de "bebi álcool à noite", mesmo sem palavra em comum. No HealthOS, os embeddings vêm da OpenAI.</li>
-<li><strong>pgvector</strong> — uma extensão do Postgres (o banco do Supabase) que guarda esses vetores e acha os mais <em>próximos</em> de uma busca. É o que permite "me lembre de mensagens parecidas com esta" em milissegundos.</li>
+<li><strong>pgvector</strong> — uma extensêo do Postgres (o banco do Supabase) que guarda esses vetores e acha os mais <em>próximos</em> de uma busca. É o que permite "me lembre de mensagens parecidas com esta" em milissegundos.</li>
 </ul>
 </div>
 <p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p2">O fluxo é simples: toda mensagem vira um embedding e é guardada. Quando você pergunta algo novo, a pergunta também vira embedding, e o <code class="font-mono text-xs bg-dark-700 px-1 rounded">pgvector</code> traz as memórias mais próximas em significado. É assim que o coach "surfa" o seu histórico e enxerga padrões.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Memória semântica: a mensagem vira embedding, é guardada como vetor no pgvector; uma nova pergunta vira embedding, o pgvector busca os vetores mais próximos por significado e devolve o recall do padrão antigo" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
+<svg aria-label="Memória semântica: a mensagem vira embedding, é guardada como vetor no pgvector; uma nova pergunta vira embedding, o pgvector busca os vetores mais próximos por significado e devolve o recall do padrêo antigo" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
 <lineargradient id="m14b-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop></lineargradient>
 <filter height="180%" id="m14b-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -393,7 +393,7 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 <rect fill="#0e1b26" height="48" rx="12" stroke="#38bdf8" stroke-width="2" width="160" x="24" y="86"></rect><text fill="#bfe6ff" text-anchor="middle" x="104" y="108">💬 mensagem</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="104" y="124">texto livre</text>
 <g filter="url(#m14b-glow)"><rect fill="#0e2018" height="48" rx="12" stroke="url(#m14b-grad)" stroke-width="2.5" width="160" x="228" y="86"></rect></g><text fill="#34d399" text-anchor="middle" x="308" y="108">🔢 embedding</text><text fill="#9fe9cf" font-size="11" text-anchor="middle" x="308" y="124">vira vetor (OpenAI)</text>
 <rect fill="#0e1b26" height="48" rx="12" stroke="#38bdf8" stroke-width="2" width="170" x="432" y="86"></rect><text fill="#bfe6ff" text-anchor="middle" x="517" y="108">🧲 pgvector</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="517" y="124">guarda + busca vizinho</text>
-<g filter="url(#m14b-glow)"><rect fill="#0e2018" height="48" rx="12" stroke="url(#m14b-grad)" stroke-width="2.5" width="170" x="646" y="86"></rect></g><text fill="#34d399" text-anchor="middle" x="731" y="108">📌 recall</text><text fill="#9fe9cf" font-size="11" text-anchor="middle" x="731" y="124">padrão por significado</text>
+<g filter="url(#m14b-glow)"><rect fill="#0e2018" height="48" rx="12" stroke="url(#m14b-grad)" stroke-width="2.5" width="170" x="646" y="86"></rect></g><text fill="#34d399" text-anchor="middle" x="731" y="108">📌 recall</text><text fill="#9fe9cf" font-size="11" text-anchor="middle" x="731" y="124">padrêo por significado</text>
 </g>
 <g fill="none" stroke-width="2">
 <path d="M184,110 L228,110" marker-end="url(#m14b-ah)" stroke="#34d399"></path>
@@ -406,16 +406,16 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 <text fill="#9fe9cf" text-anchor="middle" x="913" y="122">recovery caiu"</text>
 </g>
 <path d="M816,110 L838,110" fill="none" marker-end="url(#m14b-ah)" opacity="0.85" stroke="#34d399" stroke-width="2"></path>
-<text fill="#9fe9cf" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="500" y="180">busca por SIGNIFICADO, não por palavra exata — "taça de vinho" acha "bebi álcool à noite"</text>
+<text fill="#9fe9cf" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="500" y="180">busca por SIGNIFICADO, nêo por palavra exata — "taça de vinho" acha "bebi álcool à noite"</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> da esquerda pra direita — texto vira número (embedding), o número é guardado e comparado no pgvector, e o recall traz a memória mais parecida em significado. O coach não precisa que você use as mesmas palavras de antes.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> da esquerda pra direita — texto vira número (embedding), o número é guardado e comparado no pgvector, e o recall traz a memória mais parecida em significado. O coach nêo precisa que você use as mesmas palavras de antes.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-emerald-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Embedding</div><p class="text-xs text-neutral-400">Texto vira vetor que captura o significado.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">pgvector</div><p class="text-xs text-neutral-400">Extensão do Postgres que acha vetores próximos.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Recall</div><p class="text-xs text-neutral-400">Traz a memória parecida em sentido, não em palavra.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Padrões</div><p class="text-xs text-neutral-400">É como o coach enxerga semanas, não só a última msg.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">pgvector</div><p class="text-xs text-neutral-400">Extensêo do Postgres que acha vetores próximos.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Recall</div><p class="text-xs text-neutral-400">Traz a memória parecida em sentido, nêo em palavra.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Padrões</div><p class="text-xs text-neutral-400">É como o coach enxerga semanas, nêo só a última msg.</p></div>
 </div>
 <div class="flex justify-start mt-6">
 <button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
@@ -433,10 +433,10 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p1">Você viu uma dica de um expert ou influencer ("jejum de 16h derrete gordura"). O comando <code class="font-mono text-xs bg-dark-700 px-1 rounded">/advice</code> faz o coach <strong class="text-emerald-400">reconciliar</strong> essa dica com os <strong>seus</strong> números — e devolve uma resposta <strong>citada</strong>, dizendo onde a dica encaixa em você e onde não. A regra de ouro: <strong class="text-emerald-400">o seu dado sempre vence</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p1">Você viu uma dica de um expert ou influencer ("jejum de 16h derrete gordura"). O comando <code class="font-mono text-xs bg-dark-700 px-1 rounded">/advice</code> faz o coach <strong class="text-emerald-400">reconciliar</strong> essa dica com os <strong>seus</strong> números — e devolve uma resposta <strong>citada</strong>, dizendo onde a dica encaixa em você e onde nêo. A regra de ouro: <strong class="text-emerald-400">o seu dado sempre vence</strong>.</p>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-emerald-400 mb-2">🟢 Novo aqui?</p>
-<p class="text-sm text-neutral-300"><strong>RAG (Retrieval-Augmented Generation)</strong> — "geração aumentada por recuperação". Em vez de o LLM responder só com o que "lembra", ele primeiro <em>busca</em> material relevante (aqui: a dica externa + os seus exames/metas) e <em>gera</em> a resposta em cima desse material, citando a fonte. Resultado: menos invenção, mais ancoragem no que é seu e no que foi dito.</p>
+<p class="text-sm text-neutral-300"><strong>RAG (Retrieval-Augmented Generation)</strong> — "geraçêo aumentada por recuperaçêo". Em vez de o LLM responder só com o que "lembra", ele primeiro <em>busca</em> material relevante (aqui: a dica externa + os seus exames/metas) e <em>gera</em> a resposta em cima desse material, citando a fonte. Resultado: menos invençêo, mais ancoragem no que é seu e no que foi dito.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
@@ -444,13 +444,13 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Jejum de 16h pra todo mundo" — sem olhar a sua HOMA-IR nem o seu sono.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Repete o que o influencer disse, sem fonte e sem o seu contexto.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Some na próxima conversa; não vira padrão seu.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Some na próxima conversa; nêo vira padrêo seu.</span></li>
 </ul>
 </div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6">
 <h4 class="font-bold text-emerald-400 mb-4">✓ /advice (com RAG)</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"A ideia faz sentido pra resistência à insulina; a SUA HOMA-IR já está boa, então o ganho é pequeno."</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"A ideia faz sentido pra resistência à insulina; a SUA HOMA-IR já está boa, entêo o ganho é pequeno."</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Cita a dica E os seus marcadores; mostra de onde tirou cada parte.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Conflito entre dica e seus dados? <strong>Os seus dados vencem.</strong></span></li>
 </ul>
@@ -458,7 +458,7 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">⚖️</span> Quem ganha o desempate</h3>
-<p class="text-neutral-300 text-sm">Uma dica de internet é uma média; os seus exames são você. Quando os dois discordam, o <code class="font-mono text-xs bg-dark-700 px-1 rounded">/advice</code> é instruído a priorizar o <strong>seu</strong> número e a dizer claramente onde a dica não se aplica. Continua não sendo conselho médico — é material para levar ao seu clínico.</p>
+<p class="text-neutral-300 text-sm">Uma dica de internet é uma média; os seus exames sêo você. Quando os dois discordam, o <code class="font-mono text-xs bg-dark-700 px-1 rounded">/advice</code> é instruído a priorizar o <strong>seu</strong> número e a dizer claramente onde a dica nêo se aplica. Continua nêo sendo conselho médico — é material para levar ao seu clínico.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-emerald-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
@@ -483,9 +483,9 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p1">Cada marcador de sangue e cada SNP de DNA do painel mapeia para uma <strong class="text-emerald-400">risk flag</strong> — uma regra que liga o "porquê" no seu corpo a uma <strong>ação</strong>: um suplemento no stack, um alvo, ou um alerta. É isso que transforma exames parados num conselho mecanismo-aware. Siga o caminho regra → ação no diagrama.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p1">Cada marcador de sangue e cada SNP de DNA do painel mapeia para uma <strong class="text-emerald-400">risk flag</strong> — uma regra que liga o "porquê" no seu corpo a uma <strong>açêo</strong>: um suplemento no stack, um alvo, ou um alerta. É isso que transforma exames parados num conselho mecanismo-aware. Siga o caminho regra → açêo no diagrama.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
-<svg aria-label="Risk flags: a combinação de um SNP de DNA com um marcador de sangue dispara uma flag, que por sua vez ajusta o stack de suplemento ou levanta um alerta para o médico" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
+<svg aria-label="Risk flags: a combinaçêo de um SNP de DNA com um marcador de sangue dispara uma flag, que por sua vez ajusta o stack de suplemento ou levanta um alerta para o médico" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
 <lineargradient id="m14c-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop></lineargradient>
 <filter height="180%" id="m14c-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
@@ -496,7 +496,7 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </defs>
 <rect fill="url(#m14c-grid)" height="250" width="1000" x="0" y="0"></rect>
 <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
-<rect fill="#0e1b26" height="44" rx="11" stroke="#38bdf8" stroke-width="2" width="180" x="30" y="56"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="76">🧬 SNP: MTHFR</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="120" y="92">metilação reduzida</text>
+<rect fill="#0e1b26" height="44" rx="11" stroke="#38bdf8" stroke-width="2" width="180" x="30" y="56"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="76">🧬 SNP: MTHFR</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="120" y="92">metilaçêo reduzida</text>
 <rect fill="#0e1b26" height="44" rx="11" stroke="#38bdf8" stroke-width="2" width="180" x="30" y="150"></rect><text fill="#bfe6ff" text-anchor="middle" x="120" y="170">🩸 Homocisteína</text><text fill="#9ad6ff" font-size="11" text-anchor="middle" x="120" y="186">acima do alvo</text>
 <g filter="url(#m14c-glow)"><rect fill="#0e2018" height="50" rx="13" stroke="url(#m14c-grad)" stroke-width="2.5" width="190" x="400" y="100"></rect></g><text fill="#34d399" text-anchor="middle" x="495" y="122">🚩 risk flag</text><text fill="#9fe9cf" font-size="11" text-anchor="middle" x="495" y="139">regra DNA + exame</text>
 <rect fill="#0e2018" height="50" rx="13" stroke="#34d399" stroke-width="2" width="200" x="770" y="44"></rect><text fill="#34d399" text-anchor="middle" x="870" y="66">💊 stack de suplemento</text><text fill="#9fe9cf" font-size="11" text-anchor="middle" x="870" y="83">ex.: folato metilado</text>
@@ -508,22 +508,22 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 <path d="M590,116 C660,100 690,84 770,72" marker-end="url(#m14c-ah)" stroke="#34d399"></path>
 <path d="M590,134 C660,150 690,168 770,180" marker-end="url(#m14c-ahr)" stroke="#fb7185"></path>
 </g>
-<text fill="#9fe9cf" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="500" y="232">DNA + exame juntos disparam a flag; a flag decide a ação — suplemento (verde) ou alerta (vermelho)</text>
+<text fill="#9fe9cf" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="500" y="232">DNA + exame juntos disparam a flag; a flag decide a açêo — suplemento (verde) ou alerta (vermelho)</text>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> as entradas ciano (SNP + marcador) se combinam na flag (verde). A flag bifurca em duas ações: ajustar o stack de suplemento (verde) ou levantar um alerta para o médico (vermelho). Nenhuma entrada sozinha vira ação — é a combinação que conta.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> as entradas ciano (SNP + marcador) se combinam na flag (verde). A flag bifurca em duas ações: ajustar o stack de suplemento (verde) ou levantar um alerta para o médico (vermelho). Nenhuma entrada sozinha vira açêo — é a combinaçêo que conta.</p>
 </div>
 <div class="space-y-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-sm"><span class="text-emerald-400 font-semibold">CYP1A2 + café tarde</span> <span class="text-neutral-300">→ flag "metabolizador rápido": o coach sugere cortar cafeína cedo para não roubar o sono.</span></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-sm"><span class="text-emerald-400 font-semibold">MTHFR + homocisteína alta</span> <span class="text-neutral-300">→ flag de metilação: stack inclina para folato metilado; o número vai para o médico.</span></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-sm"><span class="text-emerald-400 font-semibold">VDR + vitamina D baixa</span> <span class="text-neutral-300">→ flag de vitamina D: alvo de reposição ajustado à sua resposta genética.</span></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-red-500/30 text-sm"><span class="text-red-400 font-semibold">ApoB / Lp(a) elevados</span> <span class="text-neutral-300">→ flag cardiometabólica: alerta forte para acompanhamento clínico — o coach não medica.</span></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-sm"><span class="text-emerald-400 font-semibold">CYP1A2 + café tarde</span> <span class="text-neutral-300">→ flag "metabolizador rápido": o coach sugere cortar cafeína cedo para nêo roubar o sono.</span></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-sm"><span class="text-emerald-400 font-semibold">MTHFR + homocisteína alta</span> <span class="text-neutral-300">→ flag de metilaçêo: stack inclina para folato metilado; o número vai para o médico.</span></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600 text-sm"><span class="text-emerald-400 font-semibold">VDR + vitamina D baixa</span> <span class="text-neutral-300">→ flag de vitamina D: alvo de reposiçêo ajustado à sua resposta genética.</span></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-red-500/30 text-sm"><span class="text-red-400 font-semibold">ApoB / Lp(a) elevados</span> <span class="text-neutral-300">→ flag cardiometabólica: alerta forte para acompanhamento clínico — o coach nêo medica.</span></div>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-emerald-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Risk flag</div><p class="text-xs text-neutral-400">Regra que liga DNA + exame a uma ação.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Risk flag</div><p class="text-xs text-neutral-400">Regra que liga DNA + exame a uma açêo.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Mapeamento</div><p class="text-xs text-neutral-400">Cada marcador/SNP aponta para flag, alvo ou suplemento.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Stack</div><p class="text-xs text-neutral-400">As flags moldam o conjunto de suplementos.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Alerta</div><p class="text-xs text-neutral-400">O clínico, não o coach, decide o que é clínico.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Alerta</div><p class="text-xs text-neutral-400">O clínico, nêo o coach, decide o que é clínico.</p></div>
 </div>
 <div class="flex justify-start mt-6">
 <button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
@@ -541,24 +541,24 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p1">Quanto melhor a IA fica, mais perigoso é esquecer o que ela <strong class="text-emerald-400">não</strong> é. O coach é uma ferramenta de registro e raciocínio — não um médico. Dois limites técnicos e uma regra de ouro fecham este módulo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p1">Quanto melhor a IA fica, mais perigoso é esquecer o que ela <strong class="text-emerald-400">nêo</strong> é. O coach é uma ferramenta de registro e raciocínio — nêo um médico. Dois limites técnicos e uma regra de ouro fecham este módulo.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> Os dois limites técnicos</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>Alucinação</strong> — o LLM pode inventar um número, um mecanismo ou uma citação com total confiança. Ele soa certo mesmo quando está errado.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>Contexto perdido</strong> — se algo não estiver no snapshot nem no recall daquele turno, o coach simplesmente não sabe. Ele raciocina sobre o que foi carregado, não sobre tudo.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>Amostras de DNA enviadas pelo correio degradam — o painel da clínica e o do Ancestry podem não bater.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>Alucinaçêo</strong> — o LLM pode inventar um número, um mecanismo ou uma citaçêo com total confiança. Ele soa certo mesmo quando está errado.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span><strong>Contexto perdido</strong> — se algo nêo estiver no snapshot nem no recall daquele turno, o coach simplesmente nêo sabe. Ele raciocina sobre o que foi carregado, nêo sobre tudo.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>Amostras de DNA enviadas pelo correio degradam — o painel da clínica e o do Ancestry podem nêo bater.</span></li>
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">🩺</span> A regra de ouro</h3>
-<p class="text-neutral-300 text-sm">Trate <strong>toda</strong> sugestão do coach como uma <strong>pergunta para levar ao médico</strong>, nunca como uma ordem para seguir. O coach é explicitamente instruído a <strong>não diagnosticar</strong> e a <strong>não mexer em medicação</strong> — ele sinaliza preocupações clínicas e encaminha para um clínico. Onde a IA ajuda: organizar, lembrar, cruzar e propor hipóteses. Onde ela para: qualquer decisão clínica.</p>
+<p class="text-neutral-300 text-sm">Trate <strong>toda</strong> sugestêo do coach como uma <strong>pergunta para levar ao médico</strong>, nunca como uma ordem para seguir. O coach é explicitamente instruído a <strong>nêo diagnosticar</strong> e a <strong>nêo mexer em medicaçêo</strong> — ele sinaliza preocupações clínicas e encaminha para um clínico. Onde a IA ajuda: organizar, lembrar, cruzar e propor hipóteses. Onde ela para: qualquer decisêo clínica.</p>
 </div>
 <!-- Checagem leve opcional -->
 <div class="ARCKHÉ-check mt-8 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-4#q1">
 <p class="font-medium mb-4">✅ Auto-checagem (opcional): o coach sugere começar um suplemento novo. Qual é a atitude certa?</p>
 <div class="ARCKHÉ-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">a) Começar na hora — a IA cruzou meus dados, então está validado</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">a) Começar na hora — a IA cruzou meus dados, entêo está validado</button>
 <button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">b) Tratar como pergunta para levar ao médico, antes de qualquer mudança</button>
 <button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">c) Ignorar — a IA sempre alucina mesmo</button>
 </div>
@@ -566,10 +566,10 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </div>
 <h3 class="text-lg font-semibold mb-3 mt-8 text-emerald-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Alucinação</div><p class="text-xs text-neutral-400">Pode estar confiante e errado ao mesmo tempo.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Alucinaçêo</div><p class="text-xs text-neutral-400">Pode estar confiante e errado ao mesmo tempo.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Contexto</div><p class="text-xs text-neutral-400">Só sabe o que foi carregado naquele turno.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Não diagnostica</div><p class="text-xs text-neutral-400">Não medica; encaminha ao clínico.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Pergunta, não ordem</div><p class="text-xs text-neutral-400">Toda sugestão vai ao médico.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Nêo diagnostica</div><p class="text-xs text-neutral-400">Nêo medica; encaminha ao clínico.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-emerald-400 font-bold text-sm mb-1">Pergunta, nêo ordem</div><p class="text-xs text-neutral-400">Toda sugestêo vai ao médico.</p></div>
 </div>
 <div class="flex justify-start mt-6">
 <button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
@@ -587,11 +587,11 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t7-p1">Dado de saúde é sensível, e o cérebro do coach (o seu <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> preenchido) é o mais sensível de todos. O HealthOS é <strong class="text-emerald-400">trancado por padrão</strong>: banco privado, acesso só pelo servidor, RLS sem políticas e segredos fora do git.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t7-p1">Dado de saúde é sensível, e o cérebro do coach (o seu <code class="font-mono text-xs bg-dark-700 px-1 rounded">CLAUDE.md</code> preenchido) é o mais sensível de todos. O HealthOS é <strong class="text-emerald-400">trancado por padrêo</strong>: banco privado, acesso só pelo servidor, RLS sem políticas e segredos fora do git.</p>
 <div class="bg-dark-800 rounded-xl border border-emerald-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-emerald-400 mb-2">🟢 Novo aqui?</p>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li><strong>RLS (Row-Level Security)</strong> — "segurança em nível de linha": recurso do Postgres que decide quem pode ler cada linha. No HealthOS ela fica ligada <em>sem nenhuma política</em> — ou seja, a chave pública (anon) não lê nada. Trava por omissão.</li>
+<li><strong>RLS (Row-Level Security)</strong> — "segurança em nível de linha": recurso do Postgres que decide quem pode ler cada linha. No HealthOS ela fica ligada <em>sem nenhuma política</em> — ou seja, a chave pública (anon) nêo lê nada. Trava por omissêo.</li>
 <li><strong>Chave service-role</strong> — a chave administrativa do Supabase que <em>contorna</em> a RLS. Só o servidor a usa, e ela vive no <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code>, nunca no navegador nem no git. É ela que dá ao coach acesso aos seus dados; vazá-la abre tudo.</li>
 </ul>
 </div>
@@ -600,7 +600,7 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 <h4 class="font-bold text-emerald-400 mb-4">✓ O que o desenho garante</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Projeto Supabase <strong>privado</strong>, na sua conta.</span></li>
-<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>RLS ligada, sem políticas: a chave anon não lê nada.</span></li>
+<li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>RLS ligada, sem políticas: a chave anon nêo lê nada.</span></li>
 <li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>service-role só no <strong>servidor</strong>; segredos em <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code>, fora do git.</span></li>
 </ul>
 </div>
@@ -615,7 +615,7 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🔑</span> Duas chaves, dois mundos</h3>
-<p class="text-neutral-300 text-sm">A <strong>anon</strong> é pública e inofensiva (com RLS sem políticas, lê nada). A <strong>service-role</strong> é o rei: abre tudo, então fica só no servidor, no <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code>. Nada sai do seu projeto além das chamadas de LLM e embedding que você escolhe fazer.</p>
+<p class="text-neutral-300 text-sm">A <strong>anon</strong> é pública e inofensiva (com RLS sem políticas, lê nada). A <strong>service-role</strong> é o rei: abre tudo, entêo fica só no servidor, no <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code>. Nada sai do seu projeto além das chamadas de LLM e embedding que você escolhe fazer.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-emerald-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
@@ -637,10 +637,10 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span> Resumo do módulo</h2>
 <div class="space-y-4 mb-8 text-sm">
 <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">O cérebro é um prompt</strong><span class="text-neutral-400"> — o CLAUDE.md (perfil, metas, exames, DNA, restrições, estilo) é o que torna o LLM o SEU coach.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Snapshot + memória</strong><span class="text-neutral-400"> — o state.py lê o "agora"; a memória semântica (embeddings + pgvector) traz o padrão de semanas atrás.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Snapshot + memória</strong><span class="text-neutral-400"> — o state.py lê o "agora"; a memória semântica (embeddings + pgvector) traz o padrêo de semanas atrás.</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">RAG e o seu dado vence</strong><span class="text-neutral-400"> — o /advice reconcilia dica externa com os seus números, citado; no conflito, você manda.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Risk flags viram ação</strong><span class="text-neutral-400"> — DNA + exame disparam flags que moldam o stack de suplemento ou levantam um alerta.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Limites e segurança</strong><span class="text-neutral-400"> — a IA alucina e perde contexto; trate sugestão como pergunta ao médico; banco trancado, segredos fora do git.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Risk flags viram açêo</strong><span class="text-neutral-400"> — DNA + exame disparam flags que moldam o stack de suplemento ou levantam um alerta.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-neutral-100">Limites e segurança</strong><span class="text-neutral-400"> — a IA alucina e perde contexto; trate sugestêo como pergunta ao médico; banco trancado, segredos fora do git.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-emerald-400 mb-2">Próximo:</h3>
@@ -658,7 +658,7 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
 <p>HealthOS — Curso ARCKHÉ · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> · 2026</p>
-<p class="mt-2 text-xs">⚠️ Conteúdo educacional. Não é conselho médico. Consulte profissionais de saúde.</p>
+<p class="mt-2 text-xs">⚠️ Conteúdo educacional. Nêo é conselho médico. Consulte profissionais de saúde.</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -687,7 +687,7 @@ metas       ApoB ↓ · massa magra ↑</code></pre>
       window.ARCKHÉ.init();
       if (ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-1-4#q1', {
         answer: 1,
-        explain: { 0: 'Não — mesmo cruzando seus dados, a IA pode errar; nada de mudar sem o médico.', 1: 'Isso. Toda sugestão é uma pergunta para levar ao clínico, nunca uma ordem.', 2: 'Ignorar é exagero — a sugestão é útil como hipótese; só não vire ação sem o médico.' }
+        explain: { 0: 'Nêo — mesmo cruzando seus dados, a IA pode errar; nada de mudar sem o médico.', 1: 'Isso. Toda sugestêo é uma pergunta para levar ao clínico, nunca uma ordem.', 2: 'Ignorar é exagero — a sugestêo é útil como hipótese; só nêo vire açêo sem o médico.' }
       });
     }
   </script>

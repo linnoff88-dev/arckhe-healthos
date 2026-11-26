@@ -185,7 +185,7 @@
 </div>
 </nav>
 <!-- BREADCRUMB -->
-<nav aria-label="Trilha de navegação" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+<nav aria-label="Trilha de navegaçêo" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
 <a class="hover:text-blue-400" href="../../index.html">Início</a><span>/</span>
 <a class="hover:text-blue-400" href="index.html">Passo a passo</a><span>/</span>
@@ -217,7 +217,7 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[220px_1fr] lg:gap-10">
 <!-- TOC -->
 <nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start text-sm" data-ARCKHÉ-toc="">
-<p class="text-neutral-400 mb-2">Seção <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">7</span></p>
+<p class="text-neutral-400 mb-2">Seçêo <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">7</span></p>
 <ol class="space-y-1 text-neutral-400">
 <li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-1">1. agent.yaml</a></li>
 <li><a class="ARCKHÉ-toc-link hover:text-blue-400" href="#topico-2">2. CLAUDE.md</a></li>
@@ -238,7 +238,7 @@
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t1-p1">O <strong class="text-blue-400">agent.yaml</strong> é o arquivo de configuração do coach: ele diz qual bot do Telegram usar e quais <strong class="text-blue-400">slash commands</strong> aparecem no menu. A pegadinha mais importante: o token <em>não</em> mora dentro dele. O arquivo guarda só o <strong>nome da variável de ambiente</strong> que aponta para o token — o segredo de verdade fica em <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code>, fora do git.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t1-p1">O <strong class="text-blue-400">agent.yaml</strong> é o arquivo de configuraçêo do coach: ele diz qual bot do Telegram usar e quais <strong class="text-blue-400">slash commands</strong> aparecem no menu. A pegadinha mais importante: o token <em>nêo</em> mora dentro dele. O arquivo guarda só o <strong>nome da variável de ambiente</strong> que aponta para o token — o segredo de verdade fica em <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code>, fora do git.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-blue-400 mb-2">🟢 Novo aqui? Três termos antes de seguir</p>
 <ul class="space-y-2 text-sm text-neutral-300">
@@ -255,13 +255,13 @@
 <pre class="p-5 text-xs sm:text-sm overflow-x-auto font-mono text-neutral-300 leading-relaxed bg-dark-900"><code># agent.yaml.example  →  copie para agent.yaml e edite
 name: health-coach
 
-# o bot NÃO guarda o token aqui — guarda o NOME da variável
+# o bot NêO guarda o token aqui — guarda o NOME da variável
 # de ambiente que o agente lê do seu ~/.env (segredo fora do git)
 telegram_bot_token_env: HEALTH_BOT_TOKEN
 
 slash_commands:
   - command: checkin
-    description: Revisão da manhã guiada pela recuperação
+    description: Revisêo da manhê guiada pela recuperaçêo
   - command: today
     description: O plano de hoje (treino, comida, café)
   - command: sofar
@@ -279,7 +279,7 @@ slash_commands:
 <h3 class="text-lg font-semibold mb-3 text-blue-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">agent.yaml</div><p class="text-xs text-neutral-400">O painel de controle do coach.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Token por env</div><p class="text-xs text-neutral-400">Guarda o nome da variável, não o segredo.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Token por env</div><p class="text-xs text-neutral-400">Guarda o nome da variável, nêo o segredo.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Slash commands</div><p class="text-xs text-neutral-400">Atalhos "/" declarados no arquivo.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">~/.env</div><p class="text-xs text-neutral-400">Onde o token de fato vive.</p></div>
 </div>
@@ -308,7 +308,7 @@ slash_commands:
 <pre class="p-5 text-xs sm:text-sm overflow-x-auto font-mono text-neutral-300 leading-relaxed bg-dark-900"><code># CLAUDE.md — o cérebro do coach (preencha com o SEU perfil)
 
 ## Meta (goal)
-&lt;ex.: recomposição — perder ~4 kg de gordura mantendo massa até dez&gt;
+&lt;ex.: recomposiçêo — perder ~4 kg de gordura mantendo massa até dez&gt;
 
 ## Exames (bloods)
 &lt;só os SEUS valores: ApoB 95, HOMA-IR 1.4, Vitamina D 28, ...&gt;
@@ -326,25 +326,25 @@ slash_commands:
 Direto e cobrando — pode ser "savage on purpose":
 me chama no flanco quando eu furo um check-in, sem rodeios.</code></pre>
 <div class="px-5 py-3 border-t border-dark-600 text-sm text-neutral-400">
-<strong class="text-blue-400">Como verificar:</strong> mande uma pergunta ao bot tipo "posso tomar café agora?" — a resposta deve citar algo do seu perfil (sua genética de cafeína, sua meta), não uma média genérica.
+<strong class="text-blue-400">Como verificar:</strong> mande uma pergunta ao bot tipo "posso tomar café agora?" — a resposta deve citar algo do seu perfil (sua genética de cafeína, sua meta), nêo uma média genérica.
           </div>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-red-400 mb-3 flex items-center"><span class="mr-2">⚠️</span> Nunca versione o CLAUDE.md preenchido</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>O template vem no repositório; o <strong>preenchido</strong> tem exames e genética reais — é informação de saúde sensível.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>O template vem no repositório; o <strong>preenchido</strong> tem exames e genética reais — é informaçêo de saúde sensível.</span></li>
 <li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>Mantenha-o fora do git (no <code class="font-mono text-xs bg-dark-700 px-1 rounded">.gitignore</code>), junto com seus valores de seed, fotos e o <code class="font-mono text-xs bg-dark-700 px-1 rounded">~/.env</code>.</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>O repo público é o blueprint <em>limpo</em> — não os registros de ninguém.</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400 mt-1">•</span><span>O repo público é o blueprint <em>limpo</em> — nêo os registros de ninguém.</span></li>
 </ul>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Por que o "estilo" importa</h3>
-<p class="text-neutral-300 text-sm">Um coach que você ignora não muda nada. Descrever o tom — gentil, técnico, ou <strong>"savage on purpose"</strong> cobrando check-ins — faz o LLM falar do jeito que <em>te</em> move. É parte do perfil tanto quanto o ApoB.</p>
+<p class="text-neutral-300 text-sm">Um coach que você ignora nêo muda nada. Descrever o tom — gentil, técnico, ou <strong>"savage on purpose"</strong> cobrando check-ins — faz o LLM falar do jeito que <em>te</em> move. É parte do perfil tanto quanto o ApoB.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-blue-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Perfil = cérebro</div><p class="text-xs text-neutral-400">O CLAUDE.md aterra cada resposta em você.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Estilo do coach</div><p class="text-xs text-neutral-400">O tom também é configuração.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Estilo do coach</div><p class="text-xs text-neutral-400">O tom também é configuraçêo.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Template vs real</div><p class="text-xs text-neutral-400">Copie o modelo, preencha o seu.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Fora do git</div><p class="text-xs text-neutral-400">O preenchido nunca é versionado.</p></div>
 </div>
@@ -364,7 +364,7 @@ me chama no flanco quando eu furo um check-in, sem rodeios.</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t3-p1">Cada slash command é um atalho que dispara uma rotina específica do coach. Você não <em>precisa</em> deles — pode só conversar normalmente — mas eles dão um botão rápido para as ações do dia. Os seis do menu vêm do <code class="font-mono text-xs bg-dark-700 px-1 rounded">agent.yaml</code>; há ainda o <code class="font-mono text-xs bg-dark-700 px-1 rounded">/healthdb</code>, que entrega um botão de link para o dashboard.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t3-p1">Cada slash command é um atalho que dispara uma rotina específica do coach. Você nêo <em>precisa</em> deles — pode só conversar normalmente — mas eles dêo um botêo rápido para as ações do dia. Os seis do menu vêm do <code class="font-mono text-xs bg-dark-700 px-1 rounded">agent.yaml</code>; há ainda o <code class="font-mono text-xs bg-dark-700 px-1 rounded">/healthdb</code>, que entrega um botêo de link para o dashboard.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="O menu de barra do Telegram abrindo em sete comandos: checkin, today, sofar, newday, supplements, advice e healthdb" class="w-full h-auto" role="img" viewbox="0 0 1000 260">
 <defs>
@@ -396,11 +396,11 @@ me chama no flanco quando eu furo um check-in, sem rodeios.</code></pre>
 <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
 <rect fill="#1c1606" height="52" opacity="0.9" rx="12" stroke="#facc15" stroke-width="1.8" width="320" x="640" y="104"></rect>
 <text fill="#facc15" x="660" y="128">/healthdb</text>
-<text fill="#e7d9a8" font-size="11" x="660" y="146">extra: botão de link p/ o dashboard</text>
+<text fill="#e7d9a8" font-size="11" x="660" y="146">extra: botêo de link p/ o dashboard</text>
 </g>
 <path d="M520,182 C580,182 600,130 640,130" fill="none" marker-end="url(#m23c-ah)" opacity="0.7" stroke="#facc15" stroke-dasharray="5 4" stroke-width="1.6"></path>
 </svg>
-<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> digitar "/" abre o menu (azul) que se ramifica nos seis comandos declarados (ciano). O <code class="font-mono">/healthdb</code> (âmbar, à direita) é um extra que manda um botão de deep-link para o dashboard.</p>
+<p class="text-xs text-neutral-400 mt-2 px-1">📊 <strong>Como ler:</strong> digitar "/" abre o menu (azul) que se ramifica nos seis comandos declarados (ciano). O <code class="font-mono">/healthdb</code> (âmbar, à direita) é um extra que manda um botêo de deep-link para o dashboard.</p>
 </div>
 <div class="overflow-x-auto mb-6 rounded-xl border border-dark-600">
 <table class="w-full text-sm">
@@ -408,13 +408,13 @@ me chama no flanco quando eu furo um check-in, sem rodeios.</code></pre>
 <tr><th class="text-left font-semibold px-4 py-3">Comando</th><th class="text-left font-semibold px-4 py-3">O que faz</th></tr>
 </thead>
 <tbody class="divide-y divide-dark-600">
-<tr class="bg-dark-900"><td class="px-4 py-3 font-mono text-blue-400 whitespace-nowrap">/checkin</td><td class="px-4 py-3 text-neutral-300">A revisão da manhã guiada pela recuperação: abre com o recovery de ontem à noite e amarra suas escolhas ao número.</td></tr>
+<tr class="bg-dark-900"><td class="px-4 py-3 font-mono text-blue-400 whitespace-nowrap">/checkin</td><td class="px-4 py-3 text-neutral-300">A revisêo da manhê guiada pela recuperaçêo: abre com o recovery de ontem à noite e amarra suas escolhas ao número.</td></tr>
 <tr class="bg-dark-900"><td class="px-4 py-3 font-mono text-blue-400 whitespace-nowrap">/today</td><td class="px-4 py-3 text-neutral-300">O plano de hoje — treino, comida e café — visivelmente condicionado ao recovery (verde = puxar, vermelho = pegar leve).</td></tr>
 <tr class="bg-dark-900"><td class="px-4 py-3 font-mono text-blue-400 whitespace-nowrap">/sofar</td><td class="px-4 py-3 text-neutral-300">Mostra o que você já registrou hoje (comida, treino, peso, café) — o acumulado do dia até agora.</td></tr>
 <tr class="bg-dark-900"><td class="px-4 py-3 font-mono text-blue-400 whitespace-nowrap">/newday</td><td class="px-4 py-3 text-neutral-300">Fecha o dia e abre um novo — útil quando você vira a página antes da rotina automática rodar.</td></tr>
 <tr class="bg-dark-900"><td class="px-4 py-3 font-mono text-blue-400 whitespace-nowrap">/supplements</td><td class="px-4 py-3 text-neutral-300">Sua agenda de suplementos: o que tomar, quando, conforme o que está no banco.</td></tr>
 <tr class="bg-dark-900"><td class="px-4 py-3 font-mono text-blue-400 whitespace-nowrap">/advice</td><td class="px-4 py-3 text-neutral-300">Conselho com citações (RAG de fontes), reconciliado aos seus próprios dados antes de te entregar.</td></tr>
-<tr class="bg-dark-900"><td class="px-4 py-3 font-mono text-yellow-400 whitespace-nowrap">/healthdb</td><td class="px-4 py-3 text-neutral-300">Extra — manda um botão de deep-link para o dashboard, com o <code class="font-mono text-xs bg-dark-700 px-1 rounded">DASHBOARD_TOKEN</code> guardado num cookie HttpOnly.</td></tr>
+<tr class="bg-dark-900"><td class="px-4 py-3 font-mono text-yellow-400 whitespace-nowrap">/healthdb</td><td class="px-4 py-3 text-neutral-300">Extra — manda um botêo de deep-link para o dashboard, com o <code class="font-mono text-xs bg-dark-700 px-1 rounded">DASHBOARD_TOKEN</code> guardado num cookie HttpOnly.</td></tr>
 </tbody>
 </table>
 </div>
@@ -472,16 +472,16 @@ me chama no flanco quando eu furo um check-in, sem rodeios.</code></pre>
 <p class="text-xs font-semibold text-neutral-400 mb-3 uppercase tracking-wide">Conversa no Telegram (ilustrativa)</p>
 <div class="space-y-3">
 <div class="flex justify-end"><div class="bg-blue-600 text-white rounded-2xl rounded-br-sm px-4 py-2 text-sm max-w-xs">oi</div></div>
-<div class="flex justify-start"><div class="bg-dark-700 text-neutral-200 rounded-2xl rounded-bl-sm px-4 py-2 text-sm max-w-md">Bom te ver. 👋 Bootei e já li seu snapshot. Quer a revisão da manhã (/checkin) ou prefere só registrar algo?</div></div>
+<div class="flex justify-start"><div class="bg-dark-700 text-neutral-200 rounded-2xl rounded-bl-sm px-4 py-2 text-sm max-w-md">Bom te ver. 👋 Bootei e já li seu snapshot. Quer a revisêo da manhê (/checkin) ou prefere só registrar algo?</div></div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">✅</span> O teste que confirma esta etapa</h3>
-<p class="text-neutral-300 text-sm">Da checklist de validação: <em>"o agente boota e responde a uma mensagem comum no Telegram"</em> e <em>"os slash commands aparecem no menu '/'"</em>. Se um "oi" recebe resposta e os comandos surgem ao digitar "/", o bot está no ar.</p>
+<p class="text-neutral-300 text-sm">Da checklist de validaçêo: <em>"o agente boota e responde a uma mensagem comum no Telegram"</em> e <em>"os slash commands aparecem no menu '/'"</em>. Se um "oi" recebe resposta e os comandos surgem ao digitar "/", o bot está no ar.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-blue-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Mensagem comum</div><p class="text-xs text-neutral-400">Não precisa de comando para conversar.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Mensagem comum</div><p class="text-xs text-neutral-400">Nêo precisa de comando para conversar.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Boot</div><p class="text-xs text-neutral-400">Sobe lendo o token do ~/.env.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Snapshot primeiro</div><p class="text-xs text-neutral-400">Toda resposta começa pelo state.py.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Resposta volta</div><p class="text-xs text-neutral-400">O LLM responde no próprio Telegram.</p></div>
@@ -502,10 +502,10 @@ me chama no flanco quando eu furo um check-in, sem rodeios.</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t5-p1">O <strong class="text-blue-400">snapshot</strong> é o retrato compacto do "agora" que o agente lê no começo de cada turno: tendência de peso, o que você comeu hoje, pressão, a recuperação de ontem à noite, o padrão de sono de 7 dias e suas metas. O script <code class="font-mono text-xs bg-dark-700 px-1 rounded">state.py</code> monta esse retrato a partir do banco — e você pode rodá-lo no terminal para ver o que o coach vê.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t5-p1">O <strong class="text-blue-400">snapshot</strong> é o retrato compacto do "agora" que o agente lê no começo de cada turno: tendência de peso, o que você comeu hoje, pressêo, a recuperaçêo de ontem à noite, o padrêo de sono de 7 dias e suas metas. O script <code class="font-mono text-xs bg-dark-700 px-1 rounded">state.py</code> monta esse retrato a partir do banco — e você pode rodá-lo no terminal para ver o que o coach vê.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-blue-400 mb-2">🟢 Novo aqui?</p>
-<p class="text-sm text-neutral-300"><strong>Snapshot de sessão</strong> — não é mágica nem IA: é só uma consulta determinística ao banco que junta as últimas linhas de cada tabela num resumo. Rodar o <code class="font-mono text-xs bg-dark-700 px-1 rounded">state.py</code> sozinho mostra exatamente o texto que entra no contexto do LLM antes de qualquer raciocínio.</p>
+<p class="text-sm text-neutral-300"><strong>Snapshot de sessêo</strong> — nêo é mágica nem IA: é só uma consulta determinística ao banco que junta as últimas linhas de cada tabela num resumo. Rodar o <code class="font-mono text-xs bg-dark-700 px-1 rounded">state.py</code> sozinho mostra exatamente o texto que entra no contexto do LLM antes de qualquer raciocínio.</p>
 </div>
 <!-- COPY-RUN 3 -->
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 overflow-hidden mb-6">
@@ -522,11 +522,11 @@ weight:   82.4 kg  (7d: -0.6 kg ↓)
 today:    1 240 kcal · 96 g proteína · café 1×
 last night: recovery 71% · HRV 64 ms · sono 7h20
 7d sleep: média 6h54  (meta 7h30)
-goals:    recomposição — manter massa, -4 kg gordura</code></pre>
+goals:    recomposiçêo — manter massa, -4 kg gordura</code></pre>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🔎</span> Por que rodar isso à parte</h3>
-<p class="text-neutral-300 text-sm">Se uma resposta do coach parece "fora do contexto", o <code class="font-mono text-xs bg-dark-700 px-1 rounded">state.py</code> é o primeiro lugar para olhar: se o snapshot está vazio ou desatualizado, o problema é dado faltando no banco — não o LLM. É a sua janela de depuração.</p>
+<p class="text-neutral-300 text-sm">Se uma resposta do coach parece "fora do contexto", o <code class="font-mono text-xs bg-dark-700 px-1 rounded">state.py</code> é o primeiro lugar para olhar: se o snapshot está vazio ou desatualizado, o problema é dado faltando no banco — nêo o LLM. É a sua janela de depuraçêo.</p>
 </div>
 <h3 class="text-lg font-semibold mb-3 text-blue-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
@@ -551,11 +551,11 @@ goals:    recomposição — manter massa, -4 kg gordura</code></pre>
 </div>
 <button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p1">O snapshot conta o "agora"; a <strong class="text-blue-400">memória semântica</strong> traz o passado relevante. Toda mensagem é guardada com um <em>embedding</em> (uma assinatura numérica do significado). Quando você pergunta algo, o <code class="font-mono text-xs bg-dark-700 px-1 rounded">mem.py recall</code> busca as mensagens passadas mais parecidas com a pergunta — mesmo que não usem as mesmas palavras — e as devolve para o coach.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p1">O snapshot conta o "agora"; a <strong class="text-blue-400">memória semântica</strong> traz o passado relevante. Toda mensagem é guardada com um <em>embedding</em> (uma assinatura numérica do significado). Quando você pergunta algo, o <code class="font-mono text-xs bg-dark-700 px-1 rounded">mem.py recall</code> busca as mensagens passadas mais parecidas com a pergunta — mesmo que nêo usem as mesmas palavras — e as devolve para o coach.</p>
 <div class="bg-dark-800 rounded-xl border border-blue-500/30 p-5 mb-6">
 <p class="text-sm font-semibold text-blue-400 mb-2">🟢 Novo aqui? Dois termos</p>
 <ul class="space-y-2 text-sm text-neutral-300">
-<li><strong>Embedding</strong> — um vetor de números que representa o <em>sentido</em> de um texto. Frases parecidas viram vetores próximos, então a busca acha por significado, não por palavra exata.</li>
+<li><strong>Embedding</strong> — um vetor de números que representa o <em>sentido</em> de um texto. Frases parecidas viram vetores próximos, entêo a busca acha por significado, nêo por palavra exata.</li>
 <li><strong>Recall semântico</strong> — "lembrar por significado": dada a sua pergunta, o sistema mede a proximidade entre os embeddings e traz as memórias mais próximas (via <code class="font-mono text-xs bg-dark-700 px-1 rounded">pgvector</code>, no Supabase).</li>
 </ul>
 </div>
@@ -568,14 +568,14 @@ goals:    recomposição — manter massa, -4 kg gordura</code></pre>
 python3 agent/scripts/mem.py recall "&lt;o que você quer lembrar&gt;"
 
 # ex.: como o álcool costuma afetar o meu sono
-python3 agent/scripts/mem.py recall "vinho à noite e recuperação"</code></pre>
+python3 agent/scripts/mem.py recall "vinho à noite e recuperaçêo"</code></pre>
 <div class="px-5 py-3 border-t border-dark-600 text-sm text-neutral-400">
-<strong class="text-blue-400">Como verificar:</strong> deve sair uma lista de mensagens passadas <strong>relevantes</strong> (com data e um score de similaridade), não a última mensagem qualquer. Saída de exemplo (fictícia):
+<strong class="text-blue-400">Como verificar:</strong> deve sair uma lista de mensagens passadas <strong>relevantes</strong> (com data e um score de similaridade), nêo a última mensagem qualquer. Saída de exemplo (fictícia):
           </div>
-<pre class="px-5 pb-5 pt-3 text-xs overflow-x-auto font-mono text-neutral-400 leading-relaxed bg-dark-900"><code>recall "vinho à noite e recuperação"  →  3 hits
+<pre class="px-5 pb-5 pt-3 text-xs overflow-x-auto font-mono text-neutral-400 leading-relaxed bg-dark-900"><code>recall "vinho à noite e recuperaçêo"  →  3 hits
 0.89  2026-06-12  "bebi 2 taças no jantar, dormi mal"
 0.84  2026-05-28  "recovery caiu p/ 48% depois do churrasco c/ cerveja"
-0.79  2026-05-09  "noites sem álcool: HRV mais alto na manhã"</code></pre>
+0.79  2026-05-09  "noites sem álcool: HRV mais alto na manhê"</code></pre>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">🧠</span> Memória é o produto</h3>
@@ -584,7 +584,7 @@ python3 agent/scripts/mem.py recall "vinho à noite e recuperação"</code></pre
 <h3 class="text-lg font-semibold mb-3 text-blue-400">Conceitos-chave</h3>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Embedding</div><p class="text-xs text-neutral-400">Assinatura numérica do significado.</p></div>
-<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">recall</div><p class="text-xs text-neutral-400">Busca por sentido, não por palavra.</p></div>
+<div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">recall</div><p class="text-xs text-neutral-400">Busca por sentido, nêo por palavra.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">pgvector</div><p class="text-xs text-neutral-400">A busca por proximidade no Supabase.</p></div>
 <div class="bg-dark-800 rounded-lg p-4 border border-dark-600"><div class="text-blue-400 font-bold text-sm mb-1">Padrões</div><p class="text-xs text-neutral-400">O passado relevante vira insight.</p></div>
 </div>
@@ -647,7 +647,7 @@ python3 agent/scripts/mem.py recall "vinho à noite e recuperação"</code></pre
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-blue-400 mb-1 font-mono text-sm">scripts/db.py</h4><p class="text-sm text-neutral-300">A porta do banco: <code class="font-mono text-xs bg-dark-700 px-1 rounded">select</code>, inserts e até criar o bucket de fotos (<code class="font-mono text-xs bg-dark-700 px-1 rounded">mkbucket</code>). Stdlib-only.</p></div>
-<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-blue-400 mb-1 font-mono text-sm">scripts/whoop-sync.py</h4><p class="text-sm text-neutral-300">Puxa recovery + sono da wearable para a tabela <code class="font-mono text-xs bg-dark-700 px-1 rounded">vitals</code>. Roda no cron da manhã (Trilha 2.4).</p></div>
+<div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-blue-400 mb-1 font-mono text-sm">scripts/whoop-sync.py</h4><p class="text-sm text-neutral-300">Puxa recovery + sono da wearable para a tabela <code class="font-mono text-xs bg-dark-700 px-1 rounded">vitals</code>. Roda no cron da manhê (Trilha 2.4).</p></div>
 <div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-blue-400 mb-1 font-mono text-sm">scripts/supplements.py</h4><p class="text-sm text-neutral-300">Constrói a agenda de suplementos que o <code class="font-mono text-xs bg-dark-700 px-1 rounded">/supplements</code> entrega.</p></div>
 <div class="bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-blue-400 mb-1 font-mono text-sm">scripts/advice.py</h4><p class="text-sm text-neutral-300">O RAG por trás do <code class="font-mono text-xs bg-dark-700 px-1 rounded">/advice</code>: conselho com citações, reconciliado aos seus dados. Único que precisa de <code class="font-mono text-xs bg-dark-700 px-1 rounded">requests</code>.</p></div>
 </div>
@@ -688,7 +688,7 @@ python3 agent/scripts/mem.py recall "vinho à noite e recuperação"</code></pre
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
 <h3 class="font-semibold text-blue-400 mb-2">Próximo módulo:</h3>
-<p class="text-neutral-300 text-sm">2.4 — Wearable e agendamento: conectar o WHOOP (OAuth), agendar o <code class="font-mono text-xs bg-dark-700 px-1 rounded">whoop-sync.py</code> e disparar a revisão da manhã todo dia.</p>
+<p class="text-neutral-300 text-sm">2.4 — Wearable e agendamento: conectar o WHOOP (OAuth), agendar o <code class="font-mono text-xs bg-dark-700 px-1 rounded">whoop-sync.py</code> e disparar a revisêo da manhê todo dia.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
 <a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Voltar para Passo a passo</a>
@@ -702,7 +702,7 @@ python3 agent/scripts/mem.py recall "vinho à noite e recuperação"</code></pre
 <footer class="border-t border-dark-600 py-8 mt-16">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
 <p>HealthOS — Curso ARCKHÉ · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a> · 2026</p>
-<p class="mt-2 text-xs">⚠️ Conteúdo educacional. Não é conselho médico. Consulte profissionais de saúde.</p>
+<p class="mt-2 text-xs">⚠️ Conteúdo educacional. Nêo é conselho médico. Consulte profissionais de saúde.</p>
 </div>
 </footer>
 <!-- SCRIPTS -->
@@ -731,7 +731,7 @@ python3 agent/scripts/mem.py recall "vinho à noite e recuperação"</code></pre
       window.ARCKHÉ.init();
       if (ARCKHÉ.registerCheck) ARCKHÉ.registerCheck('modulo-2-3#q1', {
         answer: 1,
-        explain: { 0: 'Quase — o campo existe, mas ele guarda o NOME da variável, não o token cru.', 1: 'Isso. O token vive no ~/.env; o agent.yaml só aponta para a variável HEALTH_BOT_TOKEN.', 2: 'Não — o CLAUDE.md é o perfil de saúde; segredos nunca ficam lá.' }
+        explain: { 0: 'Quase — o campo existe, mas ele guarda o NOME da variável, nêo o token cru.', 1: 'Isso. O token vive no ~/.env; o agent.yaml só aponta para a variável HEALTH_BOT_TOKEN.', 2: 'Nêo — o CLAUDE.md é o perfil de saúde; segredos nunca ficam lá.' }
       });
     }
   </script>

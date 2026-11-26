@@ -1,4 +1,4 @@
-# HealthOS â€” Curso ARCKHÉ
+# HealthOS ê¢â¬â Curso ARCKHê
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,19 +6,19 @@
 </div>
 
 
-Curso aberto sobre o **HealthOS**: um coach de saÃºde pessoal num bot do Telegram,
+Curso aberto sobre o **HealthOS**: um coach de saêÂºde pessoal num bot do Telegram,
 aterrado nos seus dados (wearable, sangue, DNA, dieta), com Supabase + pgvector,
-visÃ£o (Gemini), memÃ³ria semÃ¢ntica e dashboard.
+visêÂ£o (Gemini), memêÂ³ria semêÂ¢ntica e dashboard.
 
-**3 trilhas Â· 12 mÃ³dulos Â· 84 tÃ³picos** â€” Fundamentos, Passo a passo e Como usar.
-PÃ¡gina Ãºnica self-contained (HTML + Tailwind via CDN), com camada de aprendizagem
-(progresso, anotaÃ§Ãµes, "minha jornada", temas), no padrÃ£o dark premium ARCKHÉ AI.
+**3 trilhas êÂ· 12 mêÂ³dulos êÂ· 84 têÂ³picos** ê¢â¬â Fundamentos, Passo a passo e Como usar.
+PêÂ¡gina êÂºnica self-contained (HTML + Tailwind via CDN), com camada de aprendizagem
+(progresso, anotaêÂ§êÂµes, "minha jornada", temas), no padrêÂ£o dark premium ARCKHê AI.
 
 - No ar: https://linnoff88-dev.github.io/
-- Portal: https://ARCKHÉ AI
-- Blueprint de origem (cÃ³digo): https://github.com/earlyaidopters/health-os
+- Portal: https://ARCKHê AI
+- Blueprint de origem (cêÂ³digo): https://github.com/earlyaidopters/health-os
 
-> âš ï¸ ConteÃºdo educacional. **NÃ£o Ã© conselho mÃ©dico.** Consulte profissionais de saÃºde.
+> ê¢Å¡Â ê¯Â¸Â ConteêÂºdo educacional. **NêÂ£o êÂ© conselho mêÂ©dico.** Consulte profissionais de saêÂºde.
 
 ---
 
